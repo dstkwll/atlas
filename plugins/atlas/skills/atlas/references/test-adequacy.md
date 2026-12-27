@@ -8,7 +8,7 @@ Map important claims to observable assertions. Ask whether the test would fail i
 
 Consider each materially different affected path. If a broken implementation would produce the same evidence, change the observation or the input. For example, two successive searches that both expect the same record may hide a stale result. Choose a second query that must replace the first result. A browser check does not prove a separate CLI implementation. Also allow different correct implementations that preserve the promise.
 
-When relying on a consequential or suspect check, demonstrate that it rejects a realistic wrong outcome for the intended reason where safe. Restore the original conditions and confirm the valid case. If this is not feasible, identify the remaining uncertainty, not an observed failure. A simple direct observation can suffice without a new test harness.
+For a consequential or suspect check, use an authorized isolated copy or fixture to show that a realistic wrong outcome fails for the intended reason. Do not alter the candidate. Confirm the valid case under the original conditions. If this is not feasible, identify the remaining uncertainty, not an observed failure. A simple direct observation can suffice without a new test harness.
 
 Choose test boundaries according to the uncertainty. Small deterministic rules often suit unit tests; serialization, transactions, middleware and adapters may need integration tests; a critical user journey may need end-to-end execution. Avoid both universal test-layer requirements and treating a mocked unit test as integration proof. Assert at the boundary the user or dependent component relies on.
 
