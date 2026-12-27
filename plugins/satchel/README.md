@@ -4,6 +4,9 @@ A collection of standalone skills for everyday work with an agent. Each skill wo
 
 | Skill | Use it to |
 | --- | --- |
+| [reframe](skills/reframe/SKILL.md) | Distinguish problems that sound alike and name the observations that separate them. |
+| [sharpen](skills/sharpen/SKILL.md) | Make a prompt more rigorous without widening its scope or carrying it out. |
+| [create-verification-skill](skills/create-verification-skill/SKILL.md) | Author or update a reusable, project-specific verification skill. |
 | [wait-what](skills/wait-what/SKILL.md) | Re-explain something confusing with the context needed to understand it. |
 | [writing-for-agents](skills/writing-for-agents/SKILL.md) | Write or revise instructions for agents, including skills. |
 | [unslop](skills/unslop/SKILL.md) | Edit wordy or formulaic prose while preserving its meaning and voice. |
@@ -16,6 +19,8 @@ A collection of standalone skills for everyday work with an agent. Each skill wo
 | [catch-me-up](skills/catch-me-up/SKILL.md) | Catch up on current work and decisions that need you. |
 | [define-goal](skills/define-goal/SKILL.md) | Turn an intention into a bounded, verifiable objective. |
 | [session-canvas](skills/session-canvas/SKILL.md) | Discover and maintain a visual map of the current session. |
+
+Use `claim-check` to check a claim, measurement or reported delivery now. `to-eval` designs an evaluation. `create-verification-skill` writes or maintains the instructions a future operator can follow to verify the result again. Neither authoring nor running the resulting skill requires another plugin.
 
 Choose the skill that fits the current request. The host keeps control of tools, permissions and project instructions. Invoking a skill does not authorize publishing, sending messages or changing unrelated files.
 

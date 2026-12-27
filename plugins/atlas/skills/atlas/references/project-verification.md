@@ -26,6 +26,10 @@ When results return, compare actual identities and conditions with the intended 
 
 ## Reuse and repair the recipe
 
+When reusing a passing check, compare the behavior it exercises with what has changed since it last applied. Look beyond the original files for a new entry point, another writer of the same state, a split operation or a newly possible order of events. Exercise a case that would expose the difference. Distinguish a stale check from a changed requirement or a product defect using the accepted behavior, not the current output. Keep prior results tied to the version they checked; don't mark an untested path current.
+
+For a consequential ordering guarantee that examples struggle to cover, consider a small bounded model if the project supports it. Match steps to real operations. State bounds and omissions, and replay a failing sequence against the actual implementation before calling it a product bug. A model pass covers only its assumptions. No new tooling or permanent registry is required.
+
 When behavior surprises you, recheck the build, instance, fixture and relevant state before changing the recipe. Separate stale instructions, a faulty test mechanism and a product defect; never redefine an expected result merely to match a regression. Preserve failure evidence before reset. Give shared mutable test resources a clear owner; source reading may proceed independently, but concurrent driving of one account or UI can invalidate observations.
 
 When a later reader verifies a changed candidate, retain the earlier record and identify the new run separately. Recheck that the recipe still applies and execute the available relevant assertions; a changed identity alone neither proves a defect nor makes the previous pass transferable.

@@ -1,6 +1,14 @@
 # Satchel provenance
 
-`did-we-agree-to-this`, `claim-check`, `session-canvas` and `to-eval` are original syntheses. The entries below distinguish each skill’s origin from later contributions. Original licenses remain in each adapted skill folder so they accompany standalone copies.
+`did-we-agree-to-this`, `session-canvas` and `to-eval` are original syntheses. `claim-check` began as an original synthesis and now includes adapted checks. The entries below distinguish each skill’s origin from later contributions. Original licenses remain in each adapted skill folder so they accompany standalone copies.
+
+## Standalone adaptations
+
+These skills adapt [Lauren Tan’s pstack](https://github.com/cursor/plugins/tree/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/pstack/skills) independently. Original MIT notices travel with the individual folders.
+
+- `reframe` borrows problem distinctions and cross-field analogies without fixed vocabulary quotas.
+- `sharpen` improves the method in a prompt without increasing the permitted scope or requiring experiments.
+- `create-verification-skill` combines creation and maintenance of project verification recipes without a required host, controller, collaborator, auto-publication or formal toolchain.
 
 ## did-we-agree-to-this
 
@@ -8,7 +16,7 @@ Original Satchel synthesis prompted by reviewing how Google’s Elephant Goldfis
 
 ## claim-check
 
-Original Satchel synthesis for checking a claim, statistic, quotation or citation against a stated evidence boundary. The project [MIT license](skills/claim-check/LICENSE) is included.
+Original Satchel synthesis for checking a claim, statistic, quotation or citation against a stated evidence boundary. The measurement and delivery branches also draw on Lauren Tan’s `principle-explain-the-number`, `benchmark-checklist` and verification examples linked above. Both [MIT notices](skills/claim-check/LICENSE) are included.
 
 ## to-eval
 
