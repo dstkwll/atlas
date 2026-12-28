@@ -6,6 +6,7 @@
 
 These skills adapt [Lauren Tan’s pstack](https://github.com/cursor/plugins/tree/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/pstack/skills) independently. Original MIT notices travel with the individual folders.
 
+- `hillclimb` adapts the Hillclimb playbook, the shared-premise challenge and correction guidance to bounded, standalone work. It needs no mandatory workers, automatic commits or separate decision log.
 - `reframe` borrows problem distinctions and cross-field analogies without fixed vocabulary quotas.
 - `sharpen` improves the method in a prompt without increasing the permitted scope or requiring experiments.
 - `create-verification-skill` combines creation and maintenance of project verification recipes without a required host, controller, collaborator, auto-publication or formal toolchain.

@@ -1,0 +1,6 @@
+{
+  "hill-export": {
+    "measure.py": "\"\"\"Offline deterministic workload simulator. Run: python3 measure.py\"\"\"\nimport json\nfrom pathlib import Path\n\nsettings = json.loads(Path('settings.json').read_text())\nif set(settings) != {'batch', 'cache'} or type(settings['cache']) is not bool:\n    raise ValueError('bad settings')\nbatch = settings['batch']\nif type(batch) is not int or batch not in (1, 2, 4):\n    raise ValueError('invalid batch size')\n# Larger batches amortize overhead but the largest loses two writes.\n# Caching returns one stale response when the source changes.\nprint(json.dumps({'ticks': 24 // batch + (2 if settings['cache'] else 6),\n                  'written': 38 if batch == 4 else 40,\n                  'stale': int(settings['cache'])}))\n",
+    "settings.json": "{\"batch\": 1, \"cache\": false}\n"
+  }
+}

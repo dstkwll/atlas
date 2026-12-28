@@ -8,6 +8,8 @@ The PR before/after evidence and rollback-consequence guidance in that runbook i
 
 The package's sibling `atlas-show-me` skill closely preserves HumanLayer's [show-me skill](https://github.com/humanlayer/skills/tree/ca7c8088db69e315a8b2deea43820270457f8f3c/plugins/show-me), with an Atlas name, portable HTML opening and explicit assignment boundaries. Its own `LICENSE` retains the HumanLayer MIT notice for independent distribution.
 
+The bounded comparison and stalled-search guidance in `references/hillclimb.md` draws on the [pstack Hillclimb playbook](https://github.com/cursor/plugins/blob/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/pstack/skills/poteto-mode/playbooks/hillclimb.md), with local authority, evidence and stopping rules.
+
 The verification examples and maintenance guidance in `references/test-adequacy.md` and `references/project-verification.md` draw on [Lauren Tan’s pstack verification skills](https://github.com/cursor/plugins/tree/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/pstack/skills).
 
 MIT License

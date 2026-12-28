@@ -412,3 +412,5 @@ FIXTURES.update(json.loads((Path(__file__).parent / "artifact-consumer-fixtures.
 FIXTURES.update(json.loads((Path(__file__).parent / "transfer-fixtures.json").read_text()))
 FIXTURES.update(json.loads((Path(__file__).parent / "dependency-fixtures.json").read_text()))
 FIXTURES.update(json.loads((Path(__file__).parent / "conflict-fixtures.json").read_text()))
+FIXTURES.update(json.loads((Path(__file__).parent / "verification-menu-fixtures.json").read_text()))
+FIXTURES.update(json.loads((Path(__file__).parent / "hillclimb-fixtures.json").read_text()))

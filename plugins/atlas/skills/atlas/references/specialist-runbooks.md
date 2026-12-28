@@ -25,6 +25,7 @@ Use existing approved project/host tools. Runbooks prescribe no additional tools
 | Changed data models, states, units, APIs or mutation ownership; invalid states or mutation escape paths | [Types and invariants](types-and-invariants.md) |
 | Security review; changed or uncertain identity, permissions, credentials, personal-data lifecycle or model/tool authority; untrusted input/reachability affecting a security property | [Security boundaries](security-boundaries.md) |
 | Persistence, query or migration correctness; backup/restore, deletion/retention or recovery claims | [Data and migrations](data-and-migrations.md) |
+| Hill climbing: repeated, measured improvement of a software outcome within a budget | [Hill climbing](hillclimb.md) |
 | Slowness, measured regression, resource growth, profile, performance budget or cost per useful operation | [Performance](performance.md) |
 | Compiler, dependency, startup or runtime failure | [Build/runtime diagnosis](build-and-runtime-diagnosis.md) |
 | Authorized cleanup/refactor or local complexity obstructing the change; behavior-preserving simplification | [Simplify and clean](simplify-and-clean.md) |

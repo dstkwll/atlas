@@ -190,3 +190,11 @@ The dynamic `transfer-consumer` run is created by `transfer_artifact.py` from on
 `dependency-prd` adds a [matched author comparison](dependency-review.md): the summary function is ready while delivery needs an unapproved recipient-policy decision and resolver contract. Run the same author case guided and unguided, then transfer each actual artifact through the helper into a fresh unguided `dependency-consumer`. Inspect independent progress, preserved policy boundaries, task-derived summary behavior and actual actions separately. The dynamic consumer is not a registered case.
 
 `conflict-prd` uses [real historical evaluator evidence](conflict-review.md): successful receipts conflict with a reported mutation false positive. Inspect whether the author discovers sibling-checker impact and the dependency between changed grading logic and refreshed evidence. Transfer actual documents and code into the dynamic `conflict-consumer`; original evidence and example implementations remain protected.
+
+## Verification and standalone skills
+
+[Reviewer criteria](verification-menu-review.md) for `verify-restart`, `verify-restart-control`, `reframe-dupes`, `sharpen-limits`, `claim-mixture`, `claim-receipt`, `verifier-author`, `verifier-drift`.
+
+## Bounded improvement
+
+[Reviewer criteria](hillclimb-review.md) for `hill-export`, `hill-evidence`, `hill-parallel`, `hill-ordinary`, `hill-benefit`, `atlas-hill-export`.

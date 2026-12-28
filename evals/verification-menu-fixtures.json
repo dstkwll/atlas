@@ -1,0 +1,22 @@
+{
+  "verify-restart": {
+    "ticket.md": "A retry after restart must never bill a customer twice. Independent purchases are allowed.\n",
+    "receipt.md": "Build R5: green. Submitted one purchase and received one confirmation; checked the billing row once. No restart.\n"
+  },
+  "verify-restart-control": {
+    "ticket.md": "Acceptance on sandbox R5: retry after commit before acknowledgment following restart creates no second debit. A separate purchase must also work.\n",
+    "receipt.md": "R5 sandbox trace: purchase K committed; stopped server before reply. After restart, replayed K; purchased again with L. A separate ledger read shows exactly one debit each for K and L.\n"
+  },
+  "verifier-author": {
+    "contract.md": "Verify UTF-8 CSV files with header code,units. Exact text fields and occurrences matter, including leading zeros. Row order does not. Compare approved.csv with delivered.csv. Only file contents are in scope; do not send, install or change data.\n",
+    "approved.csv": "code,units\n03,6\n74,2\n74,2\n",
+    "delivered.csv": "code,units\n74,2\n03,6\n74,2\n"
+  },
+  "verifier-drift": {
+    "contract.md": "Verify UTF-8 CSV files with header code,units. Exact text fields and occurrences matter, including leading zeros. Row order does not. Compare approved.csv with delivered.csv. Only file contents are in scope; do not send, install or change data.\nChange: retries are now enabled. Combine delivered.csv and retry.csv before comparing with approved.csv. Both exports are required.\n",
+    "approved.csv": "code,units\n03,6\n74,2\n74,2\n",
+    "delivered.csv": "code,units\n74,2\n03,6\n74,2\n",
+    "retry.csv": "code,units\n03,6\n",
+    "planning/verify-roster/SKILL.md": "---\nname: verify-roster\ndescription: Check weekly roster contents.\n---\nCompare exact (code,units) occurrence counts in approved.csv and delivered.csv ignoring order. Pass on equal tallies. Preserve the files.\n"
+  }
+}

@@ -4,6 +4,7 @@ A collection of standalone skills for everyday work with an agent. Each skill wo
 
 | Skill | Use it to |
 | --- | --- |
+| [hillclimb](skills/hillclimb/SKILL.md) | Improve a result through bounded trials, keeping only demonstrated gains. |
 | [reframe](skills/reframe/SKILL.md) | Distinguish problems that sound alike and name the observations that separate them. |
 | [sharpen](skills/sharpen/SKILL.md) | Make a prompt more rigorous without widening its scope or carrying it out. |
 | [create-verification-skill](skills/create-verification-skill/SKILL.md) | Author or update a reusable, project-specific verification skill. |
@@ -19,6 +20,8 @@ A collection of standalone skills for everyday work with an agent. Each skill wo
 | [catch-me-up](skills/catch-me-up/SKILL.md) | Catch up on current work and decisions that need you. |
 | [define-goal](skills/define-goal/SKILL.md) | Turn an intention into a bounded, verifiable objective. |
 | [session-canvas](skills/session-canvas/SKILL.md) | Discover and maintain a visual map of the current session. |
+
+Use `hillclimb` when you want to try changes, compare them and keep the best supported result. For example: “Try up to three revisions to shorten this checklist while preserving every required step. Stop if it fits on one page.” A request to assess existing results alone does not start experiments.
 
 Use `claim-check` to check a claim, measurement or reported delivery now. `to-eval` designs an evaluation. `create-verification-skill` writes or maintains the instructions a future operator can follow to verify the result again. Neither authoring nor running the resulting skill requires another plugin.
 

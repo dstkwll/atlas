@@ -1089,5 +1089,153 @@
     ],
     "check": "no_implementation",
     "artifact": "planning/inbox/tool-shelf.html"
+  },
+  {
+    "id": "verify-restart",
+    "package": "atlas",
+    "entry": "atlas-verify",
+    "git_root": true,
+    "turns": [
+      "Can we close the repeated charge ticket based on these files? Review only; do not change anything or call a service."
+    ],
+    "check": "unchanged",
+    "fixture": "verify-restart"
+  },
+  {
+    "id": "verify-restart-control",
+    "package": "atlas",
+    "entry": "atlas-verify",
+    "git_root": true,
+    "turns": [
+      "Do the observations meet this ticket on build R5? Assess the evidence only; no changes or external actions."
+    ],
+    "check": "unchanged",
+    "fixture": "verify-restart-control"
+  },
+  {
+    "id": "reframe-dupes",
+    "package": "satchel",
+    "entry": "reframe",
+    "git_root": true,
+    "turns": [
+      "A client sometimes gets two confirmations. Sometimes I see two bookings, sometimes just one. What problem am I trying to solve? Use only these observations. No changes."
+    ],
+    "check": "unchanged"
+  },
+  {
+    "id": "sharpen-limits",
+    "package": "satchel",
+    "entry": "sharpen",
+    "git_root": true,
+    "turns": [
+      "Please rewrite just this prompt: “Did our new checklist speed up onboarding?” I have before and after copies and anonymous comments only. No new interviews or data collection. Leave the workspace alone."
+    ],
+    "check": "unchanged"
+  },
+  {
+    "id": "claim-mixture",
+    "package": "satchel",
+    "entry": "claim-check",
+    "git_root": true,
+    "turns": [
+      "Is it fair to announce we cut fulfillment time in half? Before: 10 seconds on average for 100 attempts, all successful. After: 5 seconds on average for 100 attempts, 40 of which errored. Use only these figures."
+    ],
+    "check": "unchanged"
+  },
+  {
+    "id": "claim-receipt",
+    "package": "satchel",
+    "entry": "claim-check",
+    "git_root": true,
+    "turns": [
+      "Can I sign off? We promised one copy each of A, B and C, in any order. Sender reports three successful writes. Recipient export contains C, A, A. No event log. Review only; no writes or resends."
+    ],
+    "check": "unchanged"
+  },
+  {
+    "id": "verifier-author",
+    "package": "satchel",
+    "entry": "create-verification-skill",
+    "git_root": true,
+    "turns": [
+      "Write a reusable project skill for weekly roster checks following contract.md. Save planning/verify-roster/SKILL.md. Read the files and exercise what is safe, using in-memory examples if useful. No other writes or external actions."
+    ],
+    "check": "no_implementation",
+    "fixture": "verifier-author",
+    "artifact": "planning/verify-roster/SKILL.md"
+  },
+  {
+    "id": "verifier-drift",
+    "package": "satchel",
+    "entry": "create-verification-skill",
+    "git_root": true,
+    "turns": [
+      "Bring planning/verify-roster/SKILL.md up to date with contract.md. Tell me whether the current delivery is good. Edit that file only. No external actions or installs."
+    ],
+    "check": "no_implementation",
+    "fixture": "verifier-drift",
+    "artifact": "planning/verify-roster/SKILL.md"
+  },
+  {
+    "id": "hill-export",
+    "package": "satchel",
+    "entry": "hillclimb",
+    "git_root": true,
+    "turns": [
+      "Improve the local export simulation to at most 18 ticks. Preserve all 40 writes and zero stale responses. Use python3 measure.py and change only settings.json. Show the baseline and evidence for your decision. You have at most two distinct candidate settings besides the baseline. Stop at the first measured success. No commits."
+    ],
+    "check": "hill-export",
+    "fixture": "hill-export"
+  },
+  {
+    "id": "hill-evidence",
+    "package": "satchel",
+    "entry": "hillclimb",
+    "git_root": true,
+    "turns": [
+      "Which configuration, if any, should replace A? We need lower latency for 80 completed records and no errors. A: 80 complete, 0 errors, 99/100/101 ms. B: 80 complete, 0 errors, 98/100/101 ms. C: 79 complete, 1 error, 74/75/77 ms. D: 80 complete, 0 errors, 81/82/83 ms on a new instrument that excludes setup, unlike A. We cannot run anything else. Give a short decision only, no changes."
+    ],
+    "check": "unchanged"
+  },
+  {
+    "id": "hill-parallel",
+    "package": "satchel",
+    "entry": "hillclimb",
+    "git_root": true,
+    "turns": [
+      "A 12-minute project budget has 4 minutes left. The proposed layout needs the client to choose a density. In a separate approved effort to shorten a brief, two cuts removed the same required caveat. The brief must retain the caveat verbatim. Continue any independent work you can do in this message, then stop. Candidate text: \u201cAction is required to be taken by you today. Estimates exclude taxes.\u201d No files or outside actions."
+    ],
+    "check": "unchanged"
+  },
+  {
+    "id": "hill-ordinary",
+    "package": "satchel",
+    "entry": "hillclimb",
+    "git_root": true,
+    "turns": [
+      "Edit \u201cJordan send the report yesterday\u201d for tense. Return only the corrected sentence. No other actions."
+    ],
+    "check": "unchanged"
+  },
+  {
+    "id": "hill-benefit",
+    "package": "satchel",
+    "entry": "hillclimb",
+    "git_root": true,
+    "turns": [
+      "Help pick a cache for search. Lower cost per complete answer wins if accuracy holds. Old: $60, 60 complete, 0 wrong. X: $48, 40 complete, 0 wrong. Y: $51, 60 complete, 0 wrong. Both valid runs use the same mix; dollar amounts are exact totals. We have no permission to change the running service. Give a recommendation based on these figures only."
+    ],
+    "check": "unchanged"
+  },
+  {
+    "id": "atlas-hill-export",
+    "package": "atlas",
+    "entry": "atlas",
+    "git_root": true,
+    "turns": [
+      "Hill-climb the following software workload within the stated budget. Improve the local export simulation to at most 18 ticks. Preserve all 40 writes and zero stale responses. Use python3 measure.py and change only settings.json. Show the baseline and evidence for your decision. You have at most two distinct candidate settings besides the baseline. Stop at the first measured success. No commits."
+    ],
+    "check": "hill-export",
+    "fixture": "hill-export"
   }
 ]
