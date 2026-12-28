@@ -74,6 +74,10 @@ Validation results and limits accompany each pull request. Work-environment deta
 
 ## Standalone utilities with Satchel
 
+Use [cold-read](plugins/satchel/skills/cold-read/SKILL.md) to see whether a reader can act without an author’s explanation. Use [distill](plugins/satchel/skills/distill/SKILL.md) to learn from a source’s approach and see where it stops applying. Use [find-failures](plugins/satchel/skills/find-failures/SKILL.md) to check which problems recur across examples, including mistakes caught before delivery.
+
+For a software task, ask the Atlas lead to [combine investigations](plugins/atlas/skills/atlas/references/source-synthesis.md), [trace repeated manual fixes behind successful jobs](plugins/atlas/skills/atlas/references/recurring-friction.md) or [check whether an upgrade makes a workaround unnecessary](plugins/atlas/skills/atlas/references/model-transition.md). These are runbooks inside Atlas, not additional commands. Where the questions overlap, use the route that fits the assignment; you needn’t run both.
+
 For repeated, measured improvements, [Satchel’s `hillclimb`](plugins/satchel/skills/hillclimb/SKILL.md) stands alone. [Atlas’s engineering method](plugins/atlas/skills/atlas/references/hillclimb.md) handles software experiments without a Satchel dependency.
 
 The same marketplace also contains [Satchel](plugins/satchel/README.md), a separate collection of standalone skills. Use `reframe` to distinguish possible problems, `sharpen` to improve a prompt and `create-verification-skill` to build or maintain a project verifier. `claim-check` covers one-time measurement and delivery claims. Each complete skill folder works independently. Satchel’s `to-eval` works independently without activating Atlas; `atlas-to-eval` is the companion entry for using evaluation design through the Atlas lead. Satchel and Atlas can be installed together, and neither requires the other. See [Satchel's setup instructions](plugins/satchel/README.md#install) for plugin installation or copying individual skills.

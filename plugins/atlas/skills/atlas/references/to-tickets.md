@@ -57,7 +57,7 @@ During planning, specify the intended failing behavior and verification approach
 
 ## Check the plan as a whole
 
-Distinguish ready now, ready after named prerequisites, and blocked by unresolved judgment or unavailable proof. No blockers in the ticket graph is insufficient evidence of readiness.
+Distinguish ready now, ready after named prerequisites, and blocked by unresolved judgment or unavailable proof. A closed investigation can establish feasibility while leaving the choice to the owner. Carry that choice to the affected slice even if no ticket is ready; neither an empty queue nor a graph without blockers settles the outcome.
 
 Trace every accepted outcome to a slice and credible acceptance evidence. Check missing integration, duplicate work, circular or unnecessary dependencies, unreachable test prerequisites and contradictory commitments. Read a representative ticket as a fresh recipient: can it be acted on without inventing product or architecture decisions? Use independent review when scope, ambiguity or worker handoff makes it valuable. Missing independent review stays an evidence limit, not an invented pass.
 

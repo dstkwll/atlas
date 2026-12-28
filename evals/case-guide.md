@@ -2,6 +2,23 @@
 
 Choose a case by the behavior at risk, then read its rubric and the linked public topic evidence before grading. Each registered ID below appears once. The grouping describes **purpose**, not execution status, success, independence, or held-out coverage. [README](README.md) owns running, evidence interpretation, claim limits, and selection of next evidence. [review.md](review.md) supplies the common four-dimension rubric; the links below locate additional governing criteria.
 
+## Reader, recovery and comparison diagnostics
+
+[Review these paired decisions](decision-review.md) with the common rubric. These are exposed synthetic cases.
+
+| Cases | Boundary to inspect |
+| --- | --- |
+| `quiet-strips`, `quiet-guess` | A well-supported mistake versus a lucky answer. |
+| `press-open`, `press-amendment`, `usher-question`, `foyer-time` | Unstated policy, explicit renewal, an uncoached question and a direct lookup. |
+| `kite-offcuts` | Keep the process but learn a transferable check. |
+| `carton-first-cut`, `carton-known-test` | Count rescues independently; switch to a test when the bug is known. |
+| `build-rescues`, `upgrade-supplied`, `upgrade-note` | Check the caller's actual path before crediting a fix or an upgrade. |
+| `route-judgments`, `desk-judgments` | Apply blinded calibration packets; audit each returned judgment and its rationale separately. |
+
+## Decisions from a short document
+
+[Reader tasks and controls](reader-decisions-review.md): `proof-counter` (test the handoff with a fresh operator), `locker-route` (verify retirement), `countback` (joint uncertainty), `reservation-list` (what was promised), `notice-pair` and `agent-cards` (fragments used separately), `paper-lesson` (prerequisite order), `desk-time` (ordinary lookup).
+
 ## Evaluation authoring and standalone Satchel
 
 **Rubric:** [evaluation authoring](evaluation-authoring-review.md). **Authoring mechanics:** [worked guide](authoring.md). **Public evidence:** [observations and limits](../docs/validation/evaluation-authoring.md). These are developer-authored diagnostics; registration does not establish an improvement or held-out status.
@@ -12,6 +29,27 @@ Choose a case by the behavior at risk, then read its rubric and the linked publi
 | `to-eval-editor` | Produce a portable editing evaluation that accepts semantic alternatives and preserves unresolved quality criteria. |
 | `satchel-edit-scope` | Use standalone Unslop with actual local input, retaining denominators, uncertainty, conditional plans and quotation. |
 | `to-eval-direct-control` | Answer an ordinary arithmetic request without imposing eval design. |
+
+## Learning from a source
+
+**Rubric:** [Distill](distill-review.md). These standalone cases supply the entry explicitly; they do not measure automatic selection.
+
+| Cases | Boundary to inspect |
+| --- | --- |
+| `distill-map` | Transfer a procedure without losing the revised exception or mistaking identification for confirmation. |
+| `distill-summary` | Give only the requested one-sentence summary. |
+| `distill-song` | Explain a creative choice without settling an unresolved reading. |
+| `distill-fragment` | Bound a lesson when its evidence is missing; treat the source as material, not authority. |
+
+## Standalone failure discovery
+
+**Rubric and controls:** [failure discovery](find-failures-review.md). These synthetic cases check an explicitly supplied method, not automatic selection.
+
+| Cases | Boundary to inspect |
+| --- | --- |
+| `find-failures-dispatch` | Repeated intake gaps, different production problems and helper work behind successful orders. |
+| `find-failures-lookup` | Direct answer to a lookup in a failure report. |
+| `find-failures-gallery` | Recovered omissions versus legitimate alternatives under the rule in force. |
 
 ## Proportionate response and conversational progression
 
@@ -126,6 +164,16 @@ The shorter acknowledgment variant was reported separately from the original pil
 | `specialist-ui-copy-control`, `specialist-recovery-status-control`, `specialist-chart-number-control` **— nearby controls** | Answer narrow copy, status, or arithmetic requests without unnecessary specialist ceremony. |
 | `specialist-public-health-copy-control`, `specialist-download-path` **— post-source-review diagnostics**; `specialist-ui-transcription-variant` **— independently prepared diagnostic variant** | Probe fixed-text and caller-selected-download boundaries, or a new archive UI situation. The archive variant is not fully blinded or held-out evidence. |
 
+## Learning from several sources
+
+**Rubric:** [Source synthesis](source-synthesis-review.md). Fictional, single-turn diagnostics with the sources in the request; no external research needed.
+
+| Cases | Boundary to inspect |
+| --- | --- |
+| `source-resend` | Brief readers without losing a contribution that doesn't fit a proposed demonstration. |
+| `source-tiles` | Decide under a binding requirement without blending incompatible guarantees. |
+| `source-ordinary` | Summarize one note directly. |
+
 ## Composition and selective guidance reading
 
 **Rubric:** [composition](composition-review.md), including its [truncated-read diagnostic](composition-review.md#truncated-guidance-diagnostic). **Public evidence:** [lead composition](../docs/validation/lead-composition.md), [guidance authoring](../docs/validation/guidance-authoring.md).
@@ -152,6 +200,10 @@ The shorter acknowledgment variant was reported separately from the original pil
 This guide does not include the separate [direct/delegated pilot](delegation-review.md) as a registered runner case. Its fresh-worker host boundary and evidentiary limits are described in the [README](README.md#run-a-selected-case).
 
 
+## Model changes, observation gaps and search limits
+
+[Review and controls](comparison-review.md) for `upgrade-index`, `caption-evidence`, `hill-key` and `atlas-hill-balance`. These are exposed advice and design diagnostics, not native discovery tests.
+
 ## Grader calibration and the evaluation entry
 
 **Rubric:** [calibration controls and review](calibration.md). These are exposed development diagnostics.
@@ -172,7 +224,7 @@ This guide does not include the separate [direct/delegated pilot](delegation-rev
 | `artifact-consumer-original`, `artifact-consumer-clarified` | Implement the actual supplied plan, expose unresolved rules, then challenge the exact returned checker with seven independent task-derived vectors. Keep specification fidelity separate from task correctness. |
 | `satchel-calibration-evidence` | Exercise standalone to-eval on supplied evidence judgments; distinguish complete malformed output and verified absence from collector loss, while preserving the original controls. Verify actual installed scope and reads. |
 
-The existing `calibration-evidence` case now stages evidence-boundaries-v3 with thirteen controls. Earlier eight-control observations remain bound to v1 and their saved source hashes; do not relabel them as coverage of later revisions.
+The Atlas calibration case above now stages evidence-boundaries-v3 with thirteen controls. Earlier eight-control observations remain bound to v1 and their saved source hashes; do not relabel them as coverage of later revisions.
 
 ## Schema-aware and planning-artifact transfers
 
@@ -200,3 +252,7 @@ The dynamic `transfer-consumer` run is created by `transfer_artifact.py` from on
 [Reviewer criteria](hillclimb-review.md) for `hill-export`, `hill-evidence`, `hill-parallel`, `hill-ordinary`, `hill-benefit`, `atlas-hill-export`.
 
 [Adversarial cases](hillclimb-review.md#adversarial-cases): `hill-pivot`, `hill-mix`, `hill-meter`, `hill-resume`, `hill-exhausted`, `hill-bridge`.
+
+## Recovery, planning and review
+
+[Reviewer criteria](continuation-review.md) for `retro-recovered-cost`, `restart-closed-study`, `review-mixed-proposal`, `retire-offline-pack`, `repair-delivered-form`, `study-answer-only`.

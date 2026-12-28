@@ -13,9 +13,12 @@ A collection of standalone skills for everyday work with an agent. Each skill wo
 | [unslop](skills/unslop/SKILL.md) | Edit wordy or formulaic prose while preserving its meaning and voice. |
 | [why](skills/why/SKILL.md) | Reconstruct why a decision was made from the available records. |
 | [to-questionnaire](skills/to-questionnaire/SKILL.md) | Turn unresolved questions into a questionnaire someone can answer. |
+| [find-failures](skills/find-failures/SKILL.md) | Find what actually recurs across examples, including problems that someone caught in time. |
+| [cold-read](skills/cold-read/SKILL.md) | Try the next reader’s task and locate any assumption that changes what they can do. |
 | [to-eval](skills/to-eval/SKILL.md) | Turn a requirement, quality question or failure into a useful evaluation case or plan. |
 | [claim-check](skills/claim-check/SKILL.md) | Assess claims against available evidence and identify uncertainty. |
 | [did-we-agree-to-this](skills/did-we-agree-to-this/SKILL.md) | Check a draft for promises we never made and commitments it left out. |
+| [distill](skills/distill/SKILL.md) | Learn from a source’s approach, including what to borrow and when not to copy it. |
 | [teach-me](skills/teach-me/SKILL.md) | Learn a topic through explanation, examples and practice. |
 | [catch-me-up](skills/catch-me-up/SKILL.md) | Catch up on current work and decisions that need you. |
 | [define-goal](skills/define-goal/SKILL.md) | Turn an intention into a bounded, verifiable objective. |
@@ -23,11 +26,17 @@ A collection of standalone skills for everyday work with an agent. Each skill wo
 
 Use `hillclimb` when you want to try changes, compare them and keep the best supported result. For example: “Try up to three revisions to shorten this checklist while preserving every required step. Stop if it fits on one page.” A request to assess existing results alone does not start experiments.
 
+Use `cold-read` for “Could a relief operator make the right call from this card alone?” A reader can follow a clear instruction that happens to be wrong. For a wording edit, use `unslop`; for an evaluation plan, use `to-eval`.
+
+Use `find-failures` for “Which mistakes keep coming back in these orders, even when we catch them?” If you already know the mistake and want a test for it, use `to-eval`.
+
 Use `claim-check` to check a claim, measurement or reported delivery now. `to-eval` designs an evaluation. `create-verification-skill` writes or maintains the instructions a future operator can follow to verify the result again. Neither authoring nor running the resulting skill requires another plugin.
 
 Choose the skill that fits the current request. The host keeps control of tools, permissions and project instructions. Invoking a skill does not authorize publishing, sending messages or changing unrelated files.
 
 `catch-me-up` catches you up on task progress; `wait-what` repairs a confusing explanation. `why` reconstructs a decision's history. Use `claim-check` to verify an assertion and `did-we-agree-to-this` to compare a draft with the decisions that govern it. `unslop` edits prose; `writing-for-agents` helps author agent instructions. `to-eval` designs an evaluation; it does not start a benchmark merely by being invoked. Each can be used without the others.
+
+Use `distill` for “What can I learn from how this workshop handles repairs, even without their equipment?” Use `teach-me` to practice a repair technique. For a plain summary of the workshop notes, just ask for the summary.
 
 `define-goal` can prepare a copyable objective on hosts without native goal tools. Defining an objective does not itself start the underlying work.
 
@@ -73,7 +82,7 @@ Choose plugin installation or manual copying for a skill in each host. Keeping b
 
 ## Sources and evidence
 
-The package records source credits and modification details in [PROVENANCE.md](PROVENANCE.md), separate from the task instructions. The adapted skills draw from Matt Pocock, Lauren Tan and OpenAI, with additional writing ideas from Sushruth. `did-we-agree-to-this`, `claim-check`, `session-canvas` and `to-eval` are original syntheses. `catch-me-up` began as the project owner’s original synthesis, with Ketchup guidance incorporated in the Satchel revision. Each skill with an upstream contribution retains its applicable license. Keep that license when copying a standalone skill.
+The package records source credits and modification details in [PROVENANCE.md](PROVENANCE.md), separate from the task instructions. The adapted skills draw from Matt Pocock, Lauren Tan and OpenAI, with additional writing ideas from Sushruth. `cold-read`, `did-we-agree-to-this`, `distill`, `find-failures`, `session-canvas` and `to-eval` are original syntheses. `claim-check` began as an original synthesis and now includes adapted checks. `catch-me-up` began as the project owner’s original synthesis, with Ketchup guidance incorporated in the Satchel revision. Each skill with an upstream contribution retains its applicable license. Keep that license when copying a standalone skill.
 
 All Satchel skills allow normal model discovery. Each has a distinct task and contains its own required instructions; Satchel adds no lead, required sequence, service, hooks, scripts or MCP servers. Session Canvas may create a session-scoped extension through Copilot's existing builder when that is the chosen surface. The authoring skill retains Matt's conceptual vocabulary and two-file structure. The teaching skill serves conversational learning rather than maintaining a course workspace. Atlas retains its separate software-lead and authoring methods.
 

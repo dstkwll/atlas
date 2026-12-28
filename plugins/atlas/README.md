@@ -18,6 +18,8 @@ If the profile is unavailable, invoke the Atlas plugin's skill from the `/` pick
 
 Existing organizational/project instructions and tool permissions continue to apply.
 
+Ask the lead what [several investigations teach together](skills/atlas/references/source-synthesis.md), [why passing jobs still need manual fixes](skills/atlas/references/recurring-friction.md), or [whether a workaround can go after an upgrade](skills/atlas/references/model-transition.md). These are shared runbooks, not separate commands. A review needs no installation change or standing monitoring.
+
 See the repository [setup guide](https://github.com/dstkwll/atlas/blob/main/SETUP.md) for installation, updates, manual skill use and continuity. Shared lead guidance is contained in [the skill](skills/atlas/SKILL.md) and its relative references; the profile is only a native entrypoint. The installed package contains the guidance needed during work.
 
 Select [`atlas-show-me`](skills/atlas-show-me/SKILL.md) for a concise visual explanation of the current topic, from a small call tree or structural diff to focused HTML when needed. It closely preserves HumanLayer's `show-me` examples and explicit-invocation metadata. This entry is self-contained: for standalone use, copy its complete folder with its license and metadata; it does not load or require the Atlas lead.

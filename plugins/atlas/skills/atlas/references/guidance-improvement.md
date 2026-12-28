@@ -2,6 +2,8 @@
 
 Use when evaluating changes to an agent's instructions, tools or coordination, or when recurring user corrections, failed tasks or measurable cost/coordination problems suggest the guidance itself needs repair. Start from the original request, actual artifacts and observed result. Frustration, a revert or a low score is a signal to investigate, not proof of a universal rule.
 
+For repeated manual fixes or rebuilt helpers behind successful results, trace [recurring friction](recurring-friction.md). If behavior shifted after an upgrade, [compare the setups before tuning](model-transition.md).
+
 Distinguish an unclear assignment, missing capability, bad guidance, host limitation and implementation mistake. For guidance failures, establish whether the relevant source was unavailable, available but not selected, read but not applied, or applied and incorrect; correctly followed guidance with a failing tool is a different problem. Inspect the actual source and action history before choosing a remedy. Fix selection or placement when that is the cause rather than duplicating the rule. Identify the smallest instruction or routing change that could prevent the demonstrated failure without obstructing valid neighboring tasks. When fixes repeatedly miss, test the assumption they share. Prefer a check that catches the recurring mistake over another reminder. For a sustained comparison, use [Hill climbing](hillclimb.md). Preserve the full intended outcome when choosing a recovery step.
 
 When the remedy involves wording, examples or reference placement, use [Writing agent guidance](writing-agent-guidance.md). New authoring can start there without a diagnosed failure; this method supplies diagnosis and evaluation when needed.

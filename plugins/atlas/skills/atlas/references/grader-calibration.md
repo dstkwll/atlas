@@ -20,6 +20,8 @@ Request a scoped judgment, supporting evidence and reasoning. Use the project's 
 
 Inspect both label and reasoning. A valid evidence identifier proves only that the reference exists. The cited content must support the conclusion, apply to the tested candidate, and establish the claimed effect. Matching the expected label with an invented rationale is not a calibrated judgment. Preserve contradictory evidence and unresolved disagreement.
 
+For a blind comparison, judge the delivered work first where possible. Keep the original trace and mapping for a separate process check. A menu choice can precede a denied read; confirmed delivery can precede a wrong answer. If the menu changed, check old negative labels against today’s eligible alternatives without overwriting the earlier judgment. Test what the recorder misses as well as what it flags.
+
 ## Diagnose disagreement and limit the conclusion
 
 Separate input/setup failure, unavailable evidence, ambiguous requirements, flawed reference expectations and reviewer error. Reproduce a program's false acceptance or rejection with the smallest relevant input. For an artifact-derived grader, let a fresh consumer implement the spec, then challenge it with controls derived independently from the original task. Tests that merely reproduce the spec can inherit its mistake.

@@ -10,6 +10,8 @@ Try the deletion test as a thought experiment: if this abstraction disappeared, 
 
 Treat unused-code tools and text searches as candidate evidence. Check public exports, reflection, dynamic loading, configuration strings, templates, dependency injection, generated registrations, scripts and downstream consumers before removing an apparently unreferenced symbol. A library's external consumers may not appear in this repository. If that boundary cannot be inspected, retain the symbol or propose a deliberate deprecation.
 
+For a recovery path, low usage may mean few outages or poor observation. In a disposable copy, try the surviving route as the intended caller with the failed dependency unavailable **and** the proposed removals absent together. Follow it through to the current usable result, including references, permissions and any hidden cache. A second shortcut to the same removed data won't help. Preserve necessary coverage if that test is unavailable or fails.
+
 Inspect dependency use beyond source imports: build tools, scripts, runtime plugins, assets and optional features. Use the project's package manager and reproducible lockfile updates when removal is authorized. Do not delete lockfiles, generated sources or migration history to make analysis quiet.
 
 Work in understandable increments and verify the affected behavior after each meaningful transformation. Existing characterization tests or a small separating check can establish preservation; tests need not mirror the refactor. Keep a bug fix distinguishable from behavior-preserving cleanup so reviewers can assess both claims.

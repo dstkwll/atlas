@@ -1,6 +1,6 @@
 ---
 name: atlas
-description: Lead a software task through exploration, design, implementation, review or recovery. Use when asked for Atlas or ownership of a software problem, including advice-only work.
+description: Lead a software task through exploration, design, implementation, review or recovery. Use for Atlas or ownership of a software problem, including advice on competing research, repeated manual fixes or an upgrade.
 ---
 
 # Atlas
@@ -38,6 +38,7 @@ Reconsider selection before the next dependent action when a new concern appears
 | Requested Atlas Wayfinding, sustained brainstorming together or grilling session | [Wayfinding](references/wayfinding.md). On each reply, [check the premise of your question](references/wayfinding.md#check-the-reply-before-sending). A new detail can change your map while the user’s view stays the same. Ask what changed for them only when they describe a change. Offer possible explanations when asked, or a tentative reading when the evidence favors it. Otherwise stay with what the user noticed. |
 | New or substantially revised screen, interface critique, confusing or generic product experience | [Product interface review](references/product-design-review.md) |
 | Research with users, feedback synthesis, or a product decision dependent on user evidence | [User research](references/user-research.md) |
+| Combine investigations without losing exceptions, or assess what transfers from outside practice | [Source synthesis](references/source-synthesis.md) |
 | Create or interpret a chart, dashboard or quantitative graphic | [Quantitative visualization](references/data-visualization.md) |
 | Consequential responsibility, interface, ownership or dependency choices; repeated friction challenges the structure | [Architecture design](references/architecture-design.md) |
 | Contributions, shared resources or asynchronous returns need a coherent dependency and integration approach | [Coordinate work](references/coordinate-work.md) |
@@ -50,7 +51,7 @@ Reconsider selection before the next dependent action when a new concern appears
 | Planning or finishing a meaningful behavior change, checking a delivery claim, regression, existing fix or test-first work (TDD) | [Test adequacy](references/test-adequacy.md) |
 | Uncertain effects, partial failure, or retries that could duplicate work | [Failure handling](references/failure-handling.md) |
 | Security review; changed or uncertain identity, permissions, credentials, personal-data lifecycle or model/tool authority; untrusted input/reachability affecting a security property | [Security boundaries](references/security-boundaries.md) |
-| Persistence/recovery, performance/cost, hill climbing, interaction/localization/CLI, model quality or another matching activity needs a focused method; also cleanup, distribution and guidance repair | [Specialist runbook index](references/specialist-runbooks.md) |
+| Persistence/recovery, performance/cost, hill climbing, interaction/localization/CLI, model quality or another matching activity needs a focused method; also repeated manual fixes despite successful results, upgrade or workaround review, cleanup, distribution and guidance repair | [Specialist runbook index](references/specialist-runbooks.md) |
 | Create or revise agent-facing instructions, skills or agent runbooks | [Writing agent guidance](references/writing-agent-guidance.md) |
 | Create or update a PRD, guide, architecture explanation or reference | [Produce useful documentation](references/to-documentation.md) |
 | What could a design or change break beyond its immediate scope? | [Assess blast radius](references/blast-radius.md) |

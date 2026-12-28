@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "satchel",
-  "description": "Standalone skills for bounded improvement, problem framing, prompt refinement, reusable verification, explanations, writing, decision history, questionnaires, evidence and agreement checks, evaluation design, learning, goals, session catch-up and evolving canvases.",
-  "version": "0.8.0",
+  "description": "Standalone skills for learning from sources, testing reader understanding, finding recurring failures, framing problems, refining prompts, writing, teaching, verification, evidence and agreement checks, eval design, bounded improvement, decisions, questionnaires, goals, catch-up and canvases.",
+  "version": "0.9.0",
   "repository": "https://github.com/dstkwll/atlas",
   "keywords": [
     "skills",

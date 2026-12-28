@@ -30,6 +30,8 @@ Connect each material requirement to an observable result and an appropriate che
 
 For example, after a create request loses its acknowledgment, exactly one intended item in storage is useful evidence. It does not establish that the actor reconciled the result before retrying. That claim also needs reliable operation evidence. One combined command and several commands may both implement a valid sequence.
 
+For a skill, check the actual menu, who selected it, what arrived before the decision, how it was used and whether the answer worked. A denied read can show selection without delivery. Supplying the text tests use, not discovery. Revisit an old “no skill” case when the menu changes; a direct answer and a newly available method may both serve the request.
+
 Distinguish unavailable observation from an observed bad artifact: a lost capture leaves dependent claims unknown, and a violation you did observe still fails. When grading partial captures, an absent deliverable or paired controls, read [Captured evidence](references/captured-evidence.md).
 
 If the intended observation is unavailable, say what remains untested and what would supply it. Do not substitute a keyword check for semantic understanding or a model report for an unobserved tool effect. For an artifact used by another person or agent, consider testing the next consumer's task as well as reading the artifact.

@@ -25,7 +25,7 @@ Hold workload, scoring and constraints fixed. Inspect results yourself. Missing 
 
 Require compliance and gains beyond noise. A compliant simpler tie may win for cost or simplicity goals. Otherwise retain the prior best and undo only trial edits.
 
-After repeated misses challenge the common assumption and test another cause. Where feasible add regression tests for recurring errors and verify they catch old failures and pass valid work.
+Before small gains use up the budget, consider whether a different premise is worth testing while there’s still room to confirm the result. After repeated misses challenge the common assumption and test another cause. A losing approach can suggest the next test without becoming the version to return. Where feasible add regression tests for recurring errors and verify they catch old failures and pass valid work.
 
 ## Stop
 

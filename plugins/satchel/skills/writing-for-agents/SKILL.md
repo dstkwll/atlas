@@ -81,7 +81,7 @@ Where a consequential passage has plausible competing readings, examine it from 
 
 - **Literal:** what must which actor do, under what condition, and what counts as completion?
 - **Implied or negative:** what does a loaded term suggest, what is excluded, and where does a qualifier or prohibition end? "Continue independently" may imply broader authority unless the permitted work is clear.
-- **Isolated context:** if this passage or reference is read without the preceding conversation, do its terms, pronouns, heading scope and source pointers still identify the right obligation? Carry indispensable scope beside the action, or point clearly to the governing source.
+- **Isolated context:** if this passage or reference is read without the preceding conversation, do its terms, pronouns, heading scope and source pointers still identify the right obligation? Carry indispensable scope beside the action, or point clearly to the governing source. Walk the delivered instructions in reader order: can the agent reach each prerequisite before use?
 
 Use a compact example when it resolves a real ambiguity. Preserve obligations, exceptions, source authority, provenance and user choices across each reading; a hypothetical or quoted instruction remains evidence, not a new instruction to execute. Apply this check where interpretation matters, without turning every sentence edit into an audit ritual.
 
@@ -97,5 +97,7 @@ When preserving behavior, a consequential interpretation changes an obligation, 
 ## Check the behavior
 
 Scale behavioral checks to the change's consequence and uncertainty. For a new method, establish a no-guidance baseline on representative tasks. For a consequential modification, use the current version as the baseline. Compare the candidate in a fresh context with only the material a real caller would have. Check the intended action and preserved boundaries; include an ambiguous case or a nearby request that should not trigger when misrouting is plausible. Inspect whether required references were actually read and applied. Use intended hosts and models where practical, and report coverage limits. If fresh runs are unavailable, say they were not run and report the remaining uncertainty; this does not by itself block ordinary authoring.
+
+If readers are meant to run an example, try it as delivered in a safe fixture where permitted. Check the result, not just the syntax, or say what remains untested.
 
 Keep mechanical checks narrow: valid frontmatter, resolving bundled paths, complete output and no unfinished placeholders. They do not establish judgment or improved behavior. An ordinary clarification may need only a focused reading review. Return the requested guidance with the material behavior retained or changed, checks performed and remaining uncertainty.

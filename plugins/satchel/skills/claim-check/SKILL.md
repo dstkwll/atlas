@@ -19,7 +19,9 @@ Within the requested evidence boundary, prefer the original source for what it a
 
 For numbers, check units, denominator, time period and the comparison. Distinguish a relative change from a percentage-point change, a subset from a whole, and an association from an established cause. Recalculate when the inputs are available; state assumptions when they are not.
 
-For claims about measured results, check what work actually finished. Look for changes in the mix of cases, failures, retries, caches or timing boundaries that could explain the result. Separate all attempts from successful outcomes. Check whether the effect exceeds observed variation and is plausible given how much could have changed. Give the narrowest warranted conclusion and the missing observation that would change it. Don't launch experiments as part of a fact check.
+Could unresolved items **together** change the conclusion? With eight failures and two outcomes missing, either alone keeps the count within a limit of nine; both failing would exceed it. Bound outcomes that can coexist; two reports of one loss don’t count twice. If the decision holds throughout, say so without claiming an exact result.
+
+For claims about measured results, distinguish a simulation from observed use and check what work actually finished. Look for changes in the mix of cases, failures, retries, caches or timing boundaries that could explain the result. Separate all attempts from successful outcomes. Check whether the effect exceeds observed variation and is plausible given how much could have changed. Give the narrowest warranted conclusion and the missing observation that would change it. Don't launch experiments as part of a fact check.
 
 For a reported delivery, compare the actual artifact or recipient-side evidence to the accepted request. Check contents, not only counts or acknowledgments. Distinguish a confirmed mismatch from what you cannot observe. A single current record does not establish that an action occurred only once; check the history if that matters. Inspect without resending, editing or repeating the action.
 

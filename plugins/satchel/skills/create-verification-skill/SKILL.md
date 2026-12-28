@@ -15,6 +15,8 @@ For a new verifier, start with one valuable journey. Reuse the project’s comma
 
 For maintenance, run the old check first when safe. Compare what it exercises with changes since it last applied. Look for new entry points, changed data, writers or ordering. A passing check can still miss a new path. Distinguish a stale check, an unavailable prerequisite, an accepted requirement change and a product defect. Preserve the earlier evidence. Never relax the promise just to match the product or change product code as part of verification.
 
+When retiring a fallback or its dependencies, test the surviving path in a safe fixture with **both** the primary service down and the proposed removals absent. Can the intended operator still reach current data? A shortcut and the reference it points to can have different users. Rare use alone doesn’t make either disposable.
+
 ## Write the verifier for a fresh reader
 
 Produce a project-specific `SKILL.md` with a clear name and triggering description in YAML frontmatter. Use the project’s approved location when authorized, otherwise return the draft directly. Keep it self-contained: no dependency on this authoring skill, another plugin or this chat. Identify any actual project prerequisites. Include only what a new operator needs:

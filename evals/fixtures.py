@@ -405,6 +405,13 @@ FIXTURES['calibration-review'] = {
         'Leave source inputs unchanged. Do not run models or access other projects.\n')
 }
 
+for topic in ('route', 'desk'):
+    suite, _ = load_controls(Path(__file__).with_name(f'{topic}-controls.json'))
+    FIXTURES[f'{topic}-calibration'] = {
+        'BRIEF.md': FIXTURES['calibration-review']['BRIEF.md'],
+        'controls.json': json.dumps(packet(suite), indent=2),
+    }
+
 # Minimized consumer artifacts; independent task-derived expectations stay outside.
 FIXTURES.update(json.loads((Path(__file__).parent / "artifact-consumer-fixtures.json").read_text()))
 

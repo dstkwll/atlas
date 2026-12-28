@@ -15,7 +15,7 @@ An explicit `atlas-to-documentation` invocation with no document type defaults t
 
 ## Write for the reader's next action
 
-Use [Documentation and reference evidence](documentation-and-references.md) for source/version checks and tested examples. Lead with the useful outcome, use consistent domain terms, explain non-obvious prerequisites and keep conditions beside the actions they govern. Prefer concrete examples to abstract assurances. Separate instructions, explanation and lookup material where it helps navigation; do not force a useful PRD or architecture document into a single rigid category.
+Use [Documentation and reference evidence](documentation-and-references.md) for source/version checks and tested examples. Lead with the useful outcome, use consistent domain terms, explain non-obvious prerequisites and keep conditions beside the actions they govern. Read in the order someone will act: can they recognize the prerequisite before choosing, even in a detached example? Preserve exact literals where required and the effect of each exception elsewhere. Prefer concrete examples to abstract assurances. Separate instructions, explanation and lookup material where it helps navigation; do not force a useful PRD or architecture document into a single rigid category.
 
 An existing repository format or explicit request wins. Otherwise use Markdown for ordinary guides/references and self-contained HTML for a substantial architecture document. Apply [Recoverable HTML documents](html-document.md) when using HTML, including its visual verification and recovery limits. A short answer may suffice without creating a large artifact; an explicitly requested file must still be delivered or its blocker stated.
 

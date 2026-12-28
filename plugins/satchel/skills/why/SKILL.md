@@ -21,6 +21,8 @@ Read enough of each relevant record and discussion to distinguish a suggestion f
 
 Keep the chronology intact. Distinguish proposed, rejected, accepted and superseded choices, and separate the original reason from a later reason for retaining or changing the choice. The latest record is not automatically the authority on the original decision. If a document and the implemented choice differ, preserve that distinction rather than treating the proposal as what happened.
 
+Look for a choice someone explicitly protected, not just what they edited. Silence isn’t a deliberate keep. If a change revealed a problem, check earlier versions before attributing the problem to that change.
+
 ## Weigh the evidence
 
 - **Recorded rationale:** a source explicitly states a reason. Attribute it to its author or decision record, with a precise citation and material date. This establishes the stated reason; it does not prove every participant's motive or that the reason was factually correct.

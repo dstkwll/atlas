@@ -56,6 +56,42 @@ class InstructionConditions(unittest.TestCase):
             self.assertIn('SKILL.md', metadata['candidate_files'])
             self.assertIn('to-eval/SKILL.md', metadata['staged_skill_files'])
 
+    def test_decision_cases_only_supply_the_selected_package_and_raw_task(self):
+        cases = json.loads((run.ROOT / 'evals/cases.json').read_text())
+        probes = {
+            'quiet-guess': 'cold-read', 'foyer-time': 'cold-read',
+            'kite-offcuts': 'distill', 'carton-first-cut': 'find-failures',
+            'source-tiles': 'atlas', 'build-rescues': 'atlas', 'upgrade-supplied': 'atlas',
+        }
+        for key, entry in probes.items():
+            case, = [c for c in cases if c['id'] == key]
+            for condition in ('guided', 'unguided'):
+                with self.subTest(case=key, condition=condition), tempfile.TemporaryDirectory() as d:
+                    output, host = self.exercise(Path(d), case, condition)
+                    workspace = output / 'workspace'
+                    skills = workspace / '.agents/skills'
+                    inputs = [{'type': 'text', 'text': case['turns'][0]}]
+                    if condition == 'guided':
+                        inputs.insert(0, {'type': 'skill', 'name': entry,
+                                          'path': str(skills / entry / 'SKILL.md')})
+                        if entry == 'atlas':
+                            self.assertEqual(run.snapshot(skills), run.snapshot(run.ROOT / 'plugins/atlas/skills'))
+                        else:
+                            self.assertEqual([p.name for p in skills.iterdir()], [entry])
+                            source = run.ROOT / 'plugins/satchel/skills' / entry
+                            self.assertEqual(run.snapshot(skills / entry), run.snapshot(source))
+                    else:
+                        self.assertFalse(skills.exists())
+                    calls = [c.args[1]['input'] for c in host.request.call_args_list if c.args[0] == 'turn/start']
+                    self.assertEqual(calls, [inputs])
+                    files = {p for p in run.snapshot(workspace) if p.split('/')[0] != '.agents'}
+                    self.assertEqual(files, {'AGENTS.md'})
+                    result = json.loads((output / 'result.json').read_text())
+                    self.assertTrue(result['facts']['workspace_unchanged'])
+                    self.assertEqual(result['behavior_verdict'], 'UNREVIEWED')
+                    self.assertEqual(result['routing_verdict'],
+                                     'UNREVIEWED' if condition == 'guided' else 'NOT_APPLICABLE')
+
     def test_unguided_preserves_fixture_without_skills_even_after_recovery(self):
         case = {'id': 'baseline', 'package': 'satchel', 'entry': 'unslop',
                 'fixture': 'satchel-edit-scope', 'check': 'unchanged',
