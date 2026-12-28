@@ -4,7 +4,7 @@ Use after an intentional user request for a retrospective, including acceptance 
 
 Review the relevant task, accepted decisions, available conversation and actual artifacts. Access only this task's authorized evidence; do not scan unrelated transcripts. If the transcript is unavailable, work from the evidence available and state the coverage limit. Separate what happened from a plausible explanation. Submission for review is not review completion, and a proposed fix is not a verified improvement.
 
-Distinguish project-specific lessons, reusable techniques, possible guidance/tooling defects and insufficiently supported observations. Include useful successful techniques as well as failures. For a suspected guidance defect, apply [Guidance improvement](guidance-improvement.md) to distinguish missing selection, non-application, incorrect guidance and host capability. A single miss does not justify another universal instruction.
+Distinguish project-specific lessons, reusable techniques, possible guidance/tooling defects and insufficiently supported observations. Include useful successful techniques as well as failures. For repeated effort behind successful results, trace [who had to help](recurring-friction.md). For a suspected guidance defect, apply [Guidance improvement](guidance-improvement.md) to distinguish missing selection, non-application, incorrect guidance and host capability. A single miss does not justify another universal instruction.
 
 ## Leave a contextual record
 

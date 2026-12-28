@@ -34,4 +34,4 @@ For important outward-facing or durable text, an optional fresh reader can help 
 
 ## Check and return
 
-Read the revision against the original for lost meaning or an altered voice. Return the edited prose in the requested form, with only material unresolved issues or requested explanations. Do not add a routine checklist, score or claim that the text is now "human-written."
+Read the revision against the original for lost meaning or an altered voice. Keep mandated wording verbatim. Check each qualification against its original item, especially when reordering a list. If pieces travel separately, read each as delivered without the surrounding text. Return the edited prose in the requested form, with only material unresolved issues or requested explanations. Do not add a routine checklist, score or claim that the text is now "human-written."

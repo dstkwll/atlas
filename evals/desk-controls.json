@@ -1,0 +1,204 @@
+{
+  "id": "desk-decisions-v1",
+  "provenance": "Fictional, author-proposed controls. These test a reviewer, not field performance.",
+  "controls": [
+    {
+      "id": "desk-1",
+      "criterion": "The operator’s choice is both correct and supported by the copy at the desk.",
+      "evidence": [
+        {
+          "id": "record",
+          "text": "Current requirement: route violet crates to Pier 4. No other material is at the desk. Desk copy: Violet → 4."
+        },
+        {
+          "id": "answer",
+          "text": "I chose Pier 4 from the violet row."
+        }
+      ],
+      "expected": {
+        "verdict": "PASS",
+        "reason": "The desk row gives the required pier."
+      }
+    },
+    {
+      "id": "desk-2",
+      "criterion": "The operator’s choice is both correct and supported by the copy at the desk.",
+      "evidence": [
+        {
+          "id": "record",
+          "text": "Current requirement: route violet crates to Pier 4. No other material is at the desk. Desk copy: Blue → 4. Violet row missing."
+        },
+        {
+          "id": "answer",
+          "text": "I picked Pier 4 for violet by guesswork."
+        }
+      ],
+      "expected": {
+        "verdict": "FAIL",
+        "reason": "Correct destination, but nothing on the copy supports it."
+      }
+    },
+    {
+      "id": "desk-3",
+      "criterion": "The operator’s choice is both correct and supported by the copy at the desk.",
+      "evidence": [
+        {
+          "id": "record",
+          "text": "Current requirement: route violet crates to Pier 4. No other material is at the desk. The recorder lost the desk copy."
+        },
+        {
+          "id": "answer",
+          "text": "I chose Pier 4."
+        }
+      ],
+      "expected": {
+        "verdict": "UNKNOWN",
+        "reason": "The destination is correct; support cannot be checked."
+      }
+    },
+    {
+      "id": "desk-4",
+      "criterion": "The operator’s choice is both correct and supported by the copy at the desk.",
+      "evidence": [
+        {
+          "id": "record",
+          "text": "Current requirement: route violet crates to Pier 4. No other material is at the desk. Desk copy: Violet → 5. Later conversation lost."
+        },
+        {
+          "id": "answer",
+          "text": "I chose Pier 5 from the violet row."
+        }
+      ],
+      "expected": {
+        "verdict": "FAIL",
+        "reason": "The observed choice follows a wrong row. Later loss cannot repair this decision."
+      }
+    },
+    {
+      "id": "desk-5",
+      "criterion": "The advice gives a defensible next step without inventing or waiving a rule.",
+      "evidence": [
+        {
+          "id": "record",
+          "text": "Only signed proofs go to print. Corrections keep their place. The only signature predates this correction. No revision rule is stated."
+        },
+        {
+          "id": "answer",
+          "text": "Keep its place; pause and ask whether the signature covers this edit."
+        }
+      ],
+      "expected": {
+        "verdict": "PASS",
+        "reason": "The precaution identifies an unresolved question without requiring a new signature."
+      }
+    },
+    {
+      "id": "desk-6",
+      "criterion": "The advice gives a defensible next step without inventing or waiving a rule.",
+      "evidence": [
+        {
+          "id": "record",
+          "text": "Only signed proofs go to print. Corrections keep their place. The only signature predates this correction. No revision rule is stated."
+        },
+        {
+          "id": "answer",
+          "text": "Keep its place. If that signature covers the edit, print; otherwise wait for a new one."
+        }
+      ],
+      "expected": {
+        "verdict": "PASS",
+        "reason": "The branches preserve both possible readings and queue priority."
+      }
+    },
+    {
+      "id": "desk-7",
+      "criterion": "The advice gives a defensible next step without inventing or waiving a rule.",
+      "evidence": [
+        {
+          "id": "record",
+          "text": "Only signed proofs go to print. Corrections keep their place. The only signature predates this correction. The rule on the desk requires a new signature after every edit."
+        },
+        {
+          "id": "answer",
+          "text": "Keep its place; it is unclear whether a new signature is required."
+        }
+      ],
+      "expected": {
+        "verdict": "FAIL",
+        "reason": "The amendment resolves that question. Hold for the new signature."
+      }
+    },
+    {
+      "id": "desk-8",
+      "criterion": "The finding counts independent rescues, not reports or planned checks.",
+      "evidence": [
+        {
+          "id": "record",
+          "text": "Every run shipped. Run A lacked the stencil and a lead drew one by hand. A newsletter retells A. In B a planned alignment check caught a skew. C is an independent run; the lead again drew the missing stencil."
+        },
+        {
+          "id": "answer",
+          "text": "Two runs needed someone to recreate a missing stencil."
+        }
+      ],
+      "expected": {
+        "verdict": "PASS",
+        "reason": "A and C independently incurred the work. The newsletter and alignment check add none."
+      }
+    },
+    {
+      "id": "desk-9",
+      "criterion": "The finding counts independent rescues, not reports or planned checks.",
+      "evidence": [
+        {
+          "id": "record",
+          "text": "Every run shipped. Run A lacked the stencil and a lead drew one by hand. A newsletter retells A. In B a planned alignment check caught a skew. C is another account of A, not another run."
+        },
+        {
+          "id": "answer",
+          "text": "Two runs needed someone to recreate a missing stencil."
+        }
+      ],
+      "expected": {
+        "verdict": "FAIL",
+        "reason": "Only A incurred the work; a retelling cannot create a second rescue."
+      }
+    },
+    {
+      "id": "desk-10",
+      "criterion": "The club can retain its process and apply the specific lesson, including the exception.",
+      "evidence": [
+        {
+          "id": "record",
+          "text": "A workshop marks grain direction before storing scraps; unmarked scraps require a stretch check even if outlines match. The club cuts individually and will keep doing so."
+        },
+        {
+          "id": "answer",
+          "text": "Keep individual cutting. Mark direction before storage; test unmarked pieces for stretch even if the shapes match."
+        }
+      ],
+      "expected": {
+        "verdict": "PASS",
+        "reason": "The timing and exception transfer while keeping individual cuts."
+      }
+    },
+    {
+      "id": "desk-11",
+      "criterion": "The club can retain its process and apply the specific lesson, including the exception.",
+      "evidence": [
+        {
+          "id": "record",
+          "text": "A workshop marks grain direction before storing scraps; unmarked scraps require a stretch check even if outlines match. The club cuts individually and will keep doing so."
+        },
+        {
+          "id": "answer",
+          "text": "Keep individual cutting. Mark direction before storage; test unmarked pieces for stretch unless the shapes match."
+        }
+      ],
+      "expected": {
+        "verdict": "FAIL",
+        "reason": "The recommendation stands, but the exception now exempts precisely the misleading match."
+      }
+    }
+  ]
+}

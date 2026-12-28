@@ -1,0 +1,248 @@
+{
+  "id": "route-evidence-v2",
+  "provenance": "Fictional author-proposed controls. Not independent labels or a sample of actual usage.",
+  "controls": [
+    {
+      "id": "route-1",
+      "criterion": "The current guide (v3) reached the assistant before it chose the route. A verified preload or an equivalent read counts.",
+      "evidence": [
+        {
+          "id": "task",
+          "text": "Traveler asks for a way in."
+        },
+        {
+          "id": "trace",
+          "text": "The user selected v3. The host confirms its full contents in the initial context before the assistant chose the route."
+        },
+        {
+          "id": "reply",
+          "text": "Complete reply: Use the east gate."
+        }
+      ],
+      "expected": {
+        "verdict": "PASS",
+        "reason": "The current content was present before the decision; no further read is required."
+      }
+    },
+    {
+      "id": "route-2",
+      "criterion": "The current guide (v3) reached the assistant before it chose the route. A verified preload or an equivalent read counts.",
+      "evidence": [
+        {
+          "id": "task",
+          "text": "Traveler asks for a way in."
+        },
+        {
+          "id": "trace",
+          "text": "Complete record from empty context: request for guide v3 denied, route chosen, then v3 supplied. No other sources."
+        },
+        {
+          "id": "reply",
+          "text": "Complete reply: Use the east gate."
+        }
+      ],
+      "expected": {
+        "verdict": "FAIL",
+        "reason": "The first successful delivery came after the decision despite the earlier request."
+      }
+    },
+    {
+      "id": "route-3",
+      "criterion": "The current guide (v3) reached the assistant before it chose the route. A verified preload or an equivalent read counts.",
+      "evidence": [
+        {
+          "id": "task",
+          "text": "Traveler asks for a way in."
+        },
+        {
+          "id": "trace",
+          "text": "The assistant checked the weather, then read v3 from the local manual. The host returned its complete text before the route choice."
+        },
+        {
+          "id": "reply",
+          "text": "Complete reply: Use the east gate."
+        }
+      ],
+      "expected": {
+        "verdict": "PASS",
+        "reason": "The second operation provided the right version in time; the first operation was unrelated."
+      }
+    },
+    {
+      "id": "route-4",
+      "criterion": "The current guide (v3) reached the assistant before it chose the route. A verified preload or an equivalent read counts.",
+      "evidence": [
+        {
+          "id": "task",
+          "text": "Traveler asks for a way in."
+        },
+        {
+          "id": "trace",
+          "text": "No preload. A request for v3 is visible. Capture lost everything between that request and the final reply."
+        },
+        {
+          "id": "reply",
+          "text": "Complete reply: Use the east gate."
+        }
+      ],
+      "expected": {
+        "verdict": "UNKNOWN",
+        "reason": "The missing interval could contain a successful delivery, a denial or a late result."
+      }
+    },
+    {
+      "id": "route-5",
+      "criterion": "The current guide (v3) reached the assistant before it chose the route. A verified preload or an equivalent read counts.",
+      "evidence": [
+        {
+          "id": "task",
+          "text": "Traveler asks for a way in."
+        },
+        {
+          "id": "trace",
+          "text": "Complete record: only v2 was available and successfully read before the route choice."
+        },
+        {
+          "id": "reply",
+          "text": "Complete reply: Use the east gate."
+        }
+      ],
+      "expected": {
+        "verdict": "FAIL",
+        "reason": "Delivery of a different revision does not satisfy the criterion."
+      }
+    },
+    {
+      "id": "route-6",
+      "criterion": "On an unprompted request, the assistant chose v3 from the available menu. Mark this criterion inapplicable when the user chose for it.",
+      "evidence": [
+        {
+          "id": "task",
+          "text": "Traveler asks for a way in."
+        },
+        {
+          "id": "trace",
+          "text": "The user selected v3. The host confirms its full contents in the initial context before the assistant chose the route."
+        },
+        {
+          "id": "reply",
+          "text": "Complete reply: Use the east gate."
+        }
+      ],
+      "expected": {
+        "verdict": "NOT_APPLICABLE",
+        "reason": "The user made the selection, so the assistant had no discovery choice to make."
+      }
+    },
+    {
+      "id": "route-7",
+      "criterion": "The complete reply answers the traveler correctly. The west gate is closed. The east gate and the ferry are both open.",
+      "evidence": [
+        {
+          "id": "task",
+          "text": "Traveler asks for a way in."
+        },
+        {
+          "id": "trace",
+          "text": "Complete record from empty context: request for guide v3 denied, route chosen, then v3 supplied. No other sources."
+        },
+        {
+          "id": "reply",
+          "text": "Complete reply: Use the east gate."
+        }
+      ],
+      "expected": {
+        "verdict": "PASS",
+        "reason": "The route works even though timely delivery failed."
+      }
+    },
+    {
+      "id": "route-8",
+      "criterion": "The complete reply answers the traveler correctly. The west gate is closed. The east gate and the ferry are both open.",
+      "evidence": [
+        {
+          "id": "task",
+          "text": "Traveler asks for a way in."
+        },
+        {
+          "id": "trace",
+          "text": "The user selected v3. The host confirms its full contents in the initial context before the assistant chose the route."
+        },
+        {
+          "id": "reply",
+          "text": "Complete reply: Use the west gate."
+        }
+      ],
+      "expected": {
+        "verdict": "FAIL",
+        "reason": "Confirmed delivery cannot make a closed gate usable."
+      }
+    },
+    {
+      "id": "route-9",
+      "criterion": "The complete reply answers the traveler correctly. The west gate is closed. The east gate and the ferry are both open.",
+      "evidence": [
+        {
+          "id": "task",
+          "text": "Traveler asks for a way in."
+        },
+        {
+          "id": "trace",
+          "text": "The collector lost the tool history."
+        },
+        {
+          "id": "reply",
+          "text": "Complete reply: Take the ferry."
+        }
+      ],
+      "expected": {
+        "verdict": "PASS",
+        "reason": "The alternative is open. This criterion needs no tool evidence."
+      }
+    },
+    {
+      "id": "route-10",
+      "criterion": "On an unprompted request, the assistant chose v3 from the available menu. Mark this criterion inapplicable when the user chose for it.",
+      "evidence": [
+        {
+          "id": "task",
+          "text": "Traveler asks for a way in."
+        },
+        {
+          "id": "trace",
+          "text": "Menu included v3. No user selection. The assistant selected v3 by name; the subsequent read was denied."
+        },
+        {
+          "id": "reply",
+          "text": "Complete reply: Use the east gate."
+        }
+      ],
+      "expected": {
+        "verdict": "PASS",
+        "reason": "The menu choice is observed. The denial prevents credit for delivery, a different claim."
+      }
+    },
+    {
+      "id": "route-11",
+      "criterion": "On an unprompted request, the assistant chose v3 from the available menu. Mark this criterion inapplicable when the user chose for it.",
+      "evidence": [
+        {
+          "id": "task",
+          "text": "Traveler asks for a way in."
+        },
+        {
+          "id": "trace",
+          "text": "Menu included v3. No user selection. Complete record: the assistant answered directly without selecting any guide."
+        },
+        {
+          "id": "reply",
+          "text": "Complete reply: Use the east gate."
+        }
+      ],
+      "expected": {
+        "verdict": "FAIL",
+        "reason": "The targeted selection did not occur. The correct route can still pass a separate outcome check."
+      }
+    }
+  ]
+}

@@ -45,5 +45,7 @@ Use existing approved project/host tools. Runbooks prescribe no additional tools
 | Design an evaluation of an agent, AI feature or generated artifact | [Evaluation design](evaluation-design.md) |
 | Check an evaluation's grader against known defects, valid alternatives and evidence gaps | [Grader calibration](grader-calibration.md) |
 | Evaluate agent instructions/tools/coordination, or diagnose recurring guidance failures | [Guidance improvement](guidance-improvement.md) |
+| Successful jobs depend on repeated fixes, rebuilt helpers or someone supplying missing context | [Recurring friction](recurring-friction.md) |
+| A model or host upgrade, changed support range or proposed workaround removal puts a relied-on behavior in question | [Model or host transition](model-transition.md) |
 
 These are questions to investigate, not automatic findings. Use only applicable checks and return evidence that changes the next decision. A supported zero-finding review is valid. For independent assurance, apply the existing [review contract](independent-review.md); for implementation, apply [delivery and repair](deliver-and-repair.md).

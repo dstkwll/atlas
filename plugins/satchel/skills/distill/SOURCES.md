@@ -1,0 +1,3 @@
+# Sources for `distill`
+
+Original Satchel synthesis. Two examples that informed the method are [Every’s account of testing a skill without its caller’s inputs](https://github.com/EveryInc/compound-engineering-plugin/blob/968d5ad445a5f8d4844f3174a0834606cf334373/docs/solutions/skill-design/callee-skill-evals-need-caller-shaped-tasks.md#L45) and [Udit Goenka’s distinction between scheduled and early exploration](https://github.com/uditgoenka/autoresearch/blob/81ec53b0e82046c5a085b70ea7a25a808a4c928d/.claude/skills/autoresearch/references/fork-and-flush.md#L57-L72). The instructions and bakery example were written independently. Neither source is required to use the skill.

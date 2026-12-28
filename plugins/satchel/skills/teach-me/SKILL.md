@@ -17,7 +17,7 @@ Ground unfamiliar, disputed or changing claims in suitable current sources, usin
 
 Offer a small opportunity to explain, predict, choose or try the idea. This is **retrieval practice** when they recall it themselves, rather than reread your answer. Match the attempt to their goal and respect a preference for explanation without exercises.
 
-For a choice question, avoid revealing the answer through its position, length or formatting.
+When the learner wants to practise a judgment, give them the prerequisite before the choice, not the choice itself. Try changing one condition in the worked example and let them decide whether it changes the answer and why. Avoid giving it away through position, length or formatting.
 
 Use their response as feedback: identify what works, locate the specific misconception or missing step, and give the smallest explanation or hint that makes the next attempt possible. If they request the solution, provide it and explain the reasoning. Questions are a teaching tool, not a condition for receiving an answer.
 

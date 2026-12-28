@@ -6,6 +6,8 @@ Use when consequence, ambiguity, interacting behavior or producer bias warrants 
 
 Give a fresh reviewer the outcome under review, applicable commitments, exact candidate/baseline, relevant evidence, and read-only scope. Supply raw sources instead of only the producer's narrative. Use a separate context or authorized human reviewer; changing the producer's persona is self-review. Match the number and lenses of reviewers to actual risks and explicit project requirements.
 
+If the producer's verdict could anchor the review, let the reviewer assess the original request, amendments and work before seeing that verdict. Keep evidence that could change the answer, including caller behavior, guards and choices the owner deliberately protected. Distinguish their stated reasons from inferred ones. Then compare the rationale and reassess any disagreement caused by missing context.
+
 The reviewer establishes which requirements apply before treating an absent artifact as a defect. Missing required evidence is a finding, never something the reviewer should manufacture. Review must not modify the candidate or grant product, risk, publication or merge authority.
 
 For an ambiguous bug or repeated failed repair, derive the required behavior and at least one discriminating example from the original issue, accepted amendments and inspected system before reading the producer's causal story in depth. Then test that story and candidate against the evidence. Do not require one privileged deepest function or invent an oracle for unstated user judgment; expose unresolved intent instead.
@@ -18,7 +20,7 @@ Identify the consequential assumptions that make the change safe and seek eviden
 
 Use the project's existing deterministic checks for objective properties. Inspect whether the tests reach the claimed behavior and whether evidence belongs to the candidate being delivered. Missing execution access limits the verdict; it does not justify fabricated results.
 
-Return prioritized findings with exact locations, triggering conditions, affected behavior/contract, evidence, uncertainty, and verification not performed. Separate blockers from suggestions. Avoid style preferences, speculative future problems and required documentation whose only consumer is the review itself.
+Return prioritized findings with exact locations, triggering conditions, affected behavior/contract, evidence, uncertainty, and verification not performed. Separate blockers from suggestions. When attribution affects the fix, distinguish a change that introduced the defect from one that exposed or inherited it. Compare earlier behavior under the triggering condition or leave the origin open. Avoid style preferences, speculative future problems and required documentation whose only consumer is the review itself.
 
 For a specific risk, select a lens from the [specialist index](specialist-runbooks.md). Before reporting a defect, identify the triggering input/state and bad outcome, inspect callers and framework guards, and explain why existing protection is insufficient. Pattern matches and stylistic thresholds are not findings. A zero-finding result is valid; disclose important uncertainty rather than inventing severity or approval.
 

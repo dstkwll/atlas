@@ -1,6 +1,18 @@
 # Satchel provenance
 
-`did-we-agree-to-this`, `session-canvas` and `to-eval` are original syntheses. `claim-check` began as an original synthesis and now includes adapted checks. The entries below distinguish each skill’s origin from later contributions. Original licenses remain in each adapted skill folder so they accompany standalone copies.
+`did-we-agree-to-this`, `distill`, `find-failures`, `session-canvas` and `to-eval` are original syntheses. `claim-check` began as an original synthesis and now includes adapted checks. The entries below distinguish each skill’s origin from later contributions. Original licenses remain in each adapted skill folder so they accompany standalone copies.
+
+## Cold read
+
+`cold-read` is an original Satchel method. [Reader testing without author context — source notes](skills/cold-read/SOURCES.md).
+
+## Decision and communication checks
+
+The distinction between preference and agreement in `did-we-agree-to-this` was informed by Peter Steinberger’s [speaking guidance](https://github.com/steipete/agent-scripts/blob/77fc218f56e3bedcbb881d2bab529d34e83a0267/skills/speaking/SKILL.md#L57-L80). Paul Bakaus’s [critique rubric](https://github.com/pbakaus/impeccable/blob/4216d6b1d942f86182a098b63badabaff4019138/skill/reference/critique-rubric.md#L84-L90) and Matt Pocock’s [writing beats](https://github.com/mattpocock/skills/blob/a4351dd7ce7ab86cc94a183efb05abaccbae2470/skills/in-progress/writing-beats/SKILL.md#L25-L38) informed the point-of-use and prerequisite checks in `unslop`, `writing-for-agents` and `teach-me`. These additions use original wording. The joint uncertainty and retirement checks are project examples, not donor requirements.
+
+The additions to `why` and `catch-me-up` draw on Garry Tan’s [deliberate keeps](https://github.com/garrytan/gstack/blob/09b19ebef0fdc27fa24251459a1b30035416491e/learn/sections/taste.md), Peter Steinberger’s [change attribution](https://github.com/steipete/agent-scripts/blob/77fc218f56e3bedcbb881d2bab529d34e83a0267/skills/github-deep-review/SKILL.md) and HumanLayer’s [outline revisions](https://github.com/humanlayer/skills/blob/4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329/plugins/rpi/skills/rpi/references/iterate-structure-outline/process.md). Udit Goenka’s [exploration strategy](https://github.com/uditgoenka/autoresearch/blob/81ec53b0e82046c5a085b70ea7a25a808a4c928d/.claude/skills/autoresearch/references/fork-and-flush.md) and GEPA’s [result selection](https://github.com/gepa-ai/gepa/blob/a745fdff850e352650bb419809295843c07485be/src/gepa/core/result.py) informed the early premise check and separation of a lesson from the returned result in `hillclimb`. These are original additions, not bundled implementations.
+
+In `to-eval`, the distinction between requesting a guide and receiving its contents was informed by Anthropic’s [trigger evaluation](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/skill-creator/scripts/run_eval.py#L137-L154). No script or external grader is required.
 
 ## Standalone adaptations
 
@@ -19,6 +31,10 @@ Original Satchel synthesis prompted by reviewing how Google’s Elephant Goldfis
 
 Original Satchel synthesis for checking a claim, statistic, quotation or citation against a stated evidence boundary. The measurement and delivery branches also draw on Lauren Tan’s `principle-explain-the-number`, `benchmark-checklist` and verification examples linked above. Both [MIT notices](skills/claim-check/LICENSE) are included.
 
+## find-failures
+
+`find-failures` is an original Satchel method. [Comparing examples, rescues and caller context — source notes](skills/find-failures/SOURCES.md).
+
 ## to-eval
 
 Original evaluation-design synthesis informed by Atlas’s existing evidence methods and Microsoft Vally’s [eval-authoring guide](https://microsoft.github.io/vally/guides/writing-eval-specs/). No donor prose, runtime or spec schema is copied. The complete skill works independently; Atlas’s evaluation-design runbook serves software-lead work and is not a dependency. Review shared principles together when either changes, while preserving each package’s independently usable instructions.
@@ -34,6 +50,10 @@ Modified for Satchel from [OpenAI's define-goal](https://github.com/openai/skill
 ## catch-me-up
 
 This skill began as the project owner's original synthesis under the name `reorient`. The Satchel revision incorporates guidance from Lauren Tan's [Ketchup](https://github.com/cursor/plugins/blob/978ca6e9c0e012047cd5058b8e829240336e704e/pstack/skills/ketchup/SKILL.md) for the recap window and pending decisions, including the [later pending-item clarification](https://github.com/cursor/plugins/blob/8838150c6b4829ea3c01782631213776d86df14a/pstack/skills/ketchup/SKILL.md). It uses normal discovery and concise catch-up, with new advice only on request; no sibling skill or hard word limit is required. The original [MIT license](skills/catch-me-up/LICENSE) is retained for the Ketchup contribution.
+
+## distill
+
+`distill` is an original Satchel method. [Learning from a choice and its prerequisites — source notes](skills/distill/SOURCES.md).
 
 ## teach-me
 

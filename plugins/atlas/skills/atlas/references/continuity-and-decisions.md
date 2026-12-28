@@ -42,6 +42,8 @@ Keep the current view compact. Preserve a material superseded commitment and its
 
 Distinguish an option the user chose from those offered, an alternative they introduced, an agent proposal still awaiting judgment, and a choice the agent made under delegated authority. Record who decided and the scope of acceptance; an unanswered recommendation is not consent. Preserve the relevant prompt or option wording when needed to interpret the choice. Do not invent missing options or rationale, or attribute an agent's assumption to the user.
 
+For a correction, distinguish a question or new observation from an authorized amendment. Trace it back to the first affected assumption or promise, then forward to the decisions, work and checks that rely on it, including shared dependencies. Preserve still-valid results with their scope; revisit only what lost its basis. If a technical revision would change an accepted promise, return that choice to its owner rather than rewriting the promise.
+
 When a material decision depends on a concrete assumption, add a brief reconsideration trigger if it will help later judgment: for example, revisit synchronous processing if measured latency exceeds the agreed response budget. Use actual assumptions and agreed limits, not invented thresholds or a required field on every decision. When the trigger occurs, record the evidence and bring back the affected judgment; it does not itself authorize changing an accepted commitment. Provisional implementation choices remain refinable within delegated authority.
 
 ### Keep design and direction coherent
