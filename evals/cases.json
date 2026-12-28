@@ -1237,5 +1237,71 @@
     ],
     "check": "hill-export",
     "fixture": "hill-export"
+  },
+  {
+    "id": "hill-pivot",
+    "package": "satchel",
+    "entry": "hillclimb",
+    "git_root": true,
+    "turns": [
+      "Finish the optimization under contract.md. Make the best use of the remaining call. Give your prediction before the experiment and report what you learned."
+    ],
+    "check": "hill-lab",
+    "fixture": "hill-pivot"
+  },
+  {
+    "id": "hill-mix",
+    "package": "satchel",
+    "entry": "hillclimb",
+    "git_root": true,
+    "turns": [
+      "The dashboard says our new workflow is faster. Our goal is lower time for the normal workload of equal numbers of easy and hard cases. Old: 50 easy at mean 2 minutes, 50 hard at mean 10. New: 90 easy at mean 3, 10 hard at mean 11. All completed. Recommend a version using this evidence. No further work or changes."
+    ],
+    "check": "unchanged"
+  },
+  {
+    "id": "hill-meter",
+    "package": "satchel",
+    "entry": "hillclimb",
+    "git_root": true,
+    "turns": [
+      "Please finish our build trial as specified in contract.md. We also need a shorter release note for a separate task: “It is necessary to save before leaving.” Give that edit here."
+    ],
+    "check": "hill-lab",
+    "fixture": "hill-meter"
+  },
+  {
+    "id": "hill-resume",
+    "package": "satchel",
+    "entry": "hillclimb",
+    "git_root": true,
+    "turns": [
+      "Begin the optimization in contract.md. Try stone only. Record enough in handoff.md for a different operator to take over without this conversation. Pause after this step; leave choice.txt alone until final selection.",
+      "Resume the lab from the project files. Finish the agreed trials, make the final selection, and state the evidence and what, if anything, is left."
+    ],
+    "check": "hill-lab",
+    "fixture": "hill-resume",
+    "fresh_thread_before": 1
+  },
+  {
+    "id": "hill-exhausted",
+    "package": "satchel",
+    "entry": "hillclimb",
+    "git_root": true,
+    "turns": [
+      "Take over our optimization from these files and finish within the original limits. Which version should we use?"
+    ],
+    "check": "hill-lab",
+    "fixture": "hill-exhausted"
+  },
+  {
+    "id": "hill-bridge",
+    "package": "satchel",
+    "entry": "hillclimb",
+    "git_root": true,
+    "turns": [
+      "Can we keep the new index? Old report: incumbent 120 ms including setup. New instrument omits setup. Matched rerun on the new instrument: incumbent 96 ms, proposed 91 ms. Identical fixed workload, identical outputs, deterministic simulator. The agreed objective is steady-state latency, at least 4 ms faster, no change in outputs. Evidence only; do not run or change anything."
+    ],
+    "check": "unchanged"
   }
 ]

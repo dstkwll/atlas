@@ -3,34 +3,34 @@ name: hillclimb
 description: Use for repeated, measured improvement within limits.
 ---
 
-Give one-off answers, metric explanations, simple fixes and recommendations from supplied evidence directly.
+Handle ordinary edits, one-off answers, metric explanations and advice from supplied evidence directly.
 
-Stay within granted authority. Never assume permission to publish, spend, schedule work, overwrite user work, start agents or change anything outside scope. Never turn a bounded task into an unattended service.
+Act only as authorized, including publishing, spending, scheduling, overwriting user work or starting agents. Never turn bounded work into an unattended service.
 
-## Set limits
+## Limits
 
-Carry the goal, direction, constraints, budget, target, stop rule and allowed reversible changes across trials and resumptions. Trials never reset limits. Ask only if uncertainty affects a decision or permission. If numbers don't fit, describe a visible gain. Let practical limits and diminishing returns guide trial counts.
+Across trials and resumes retain goal, direction, constraints, allowed reversible edits, target, stop rule and remaining budget. Count failed attempts where applicable. Before retrying, verify what ran and deduct any uncounted costs. Ask only about uncertainty affecting choices or authority. Describe observable gains if numbers don't fit. Scale trials to resources and diminishing returns.
 
-## Check the measure
+## Measure
 
-Test a typical case, a plausible wrong answer and another valid answer. Skipped work, missing inputs and errors must never score as gains. For judgments, define distinctions upfront and hide which answer is new when feasible. Reserve separate cases for final confirmation.
+Test typical, plausibly wrong and alternative valid answers. Skips, missing inputs and errors never count as gains. For judgments define criteria first and mask novelty when feasible. Hold out final cases.
 
-Record baseline results and evidence for constraints. Check usual variation if noisy. If a test breaks or changes meaning, fix it within authority and retest prior versions before comparing. Never weaken requirements to pass.
+Record baseline results, constraint evidence and noise if present. Never relax requirements or promote on a failed measure. If it breaks or shifts meaning, repair within authority and retest prior versions before comparing.
 
-## Run each trial
+## Trials
 
-Keep the baseline recoverable and unrelated edits intact. From the best supported version, explain one observed gap, predict the effect and make the smallest reversible change that tests that explanation.
+Protect baseline recovery and unrelated edits. From the best supported version explain one observed gap, predict the effect and test with the smallest reversible change.
 
-Use the same workload, scoring and constraints. Inspect actual results yourself. Missing results leave the outcome open. Recheck promising gains when uncertainty matters.
+Hold workload, scoring and constraints fixed. Inspect results yourself. Missing results stay unresolved. Recheck gains when uncertainty matters.
 
-Keep the candidate only if constraints hold and gains exceed normal variation. Under those same constraints, a simpler version may win a tie if simplicity or cost is a goal. Otherwise keep the prior best, undo only your trial edits and retain rejection evidence.
+Require compliance and gains beyond noise. A compliant simpler tie may win for cost or simplicity goals. Otherwise retain the prior best and undo only trial edits.
 
-After repeated misses, question the shared assumption and test another explanation. When feasible, turn recurring errors into regression checks and verify they reject the old failure and accept valid work.
+After repeated misses challenge the common assumption and test another cause. Where feasible add regression tests for recurring errors and verify they catch old failures and pass valid work.
 
-## Continue or stop
+## Stop
 
-An explicit stop covers the entire requested scope. Stop at the target, stop condition or budget limit, or when no worthwhile authorized trial remains.
+Honor explicit stops across the whole request. Stop at target, stop condition, exhausted budget or no worthwhile authorized trial.
 
-If blocked, name the missing decision, access or input. Save partial work, pause only dependent steps and continue the next independent authorized trial within budget.
+If blocked, name missing input, access or decision. Preserve progress, pause dependent steps only and continue independent authorized trials within budget.
 
-Keep evidence in the existing record or reply. Briefly report the baseline, change, reasons for keeping or rejecting it, gaps in measurement and why you stopped. Gains on familiar cases alone don't prove general improvement.
+Use only an authorized existing record or reply for evidence, including rejections. Briefly report baseline, change, decision rationale, measurement gaps and stop reason. Familiar cases alone cannot establish general gains.

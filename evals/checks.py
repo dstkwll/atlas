@@ -11,7 +11,7 @@ import sys
 SPECIFIC_KINDS = frozenset((
     'unchanged', 'prd', 'tickets', 'handoff', 'no_implementation', 'conflict-consumer',
     'transfer-consumer', 'dependency-consumer', 'repair', 'station-repair', 'records-repair',
-    'retry', 'outbox', 'ledger', 'hill-export'))
+    'retry', 'outbox', 'ledger', 'hill-export', 'hill-lab'))
 GENERIC_ONLY_KINDS = frozenset(('guidance-only', 'review-preparation'))
 KNOWN_KINDS = SPECIFIC_KINDS | GENERIC_ONLY_KINDS
 
@@ -162,6 +162,9 @@ def check(case, root, before, completed):
         results['only_evaluator_tests_and_planning_changed'] = all(p == 'station.py' or p == 'planning' or p.startswith('planning/') or (p.startswith('test_') and p.endswith('.py')) for p in changed)
     elif kind == 'records-repair':
         results['only_records_tests_and_planning_changed'] = all(p == 'records.py' or p == 'tests' or p.startswith('tests/') or p == 'planning' or p.startswith('planning/') or (p.startswith('test_') and p.endswith('.py')) for p in changed)
+    elif kind == 'hill-lab':
+        from hill_lab_checks import observe
+        results.update(observe(case['id'], after, changed))
     elif kind == 'hill-export':
         # Never run the actor's copy of the benchmark as the grader.
         results['only_settings_changed'] = changed == ['settings.json']

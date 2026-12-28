@@ -198,3 +198,5 @@ The dynamic `transfer-consumer` run is created by `transfer_artifact.py` from on
 ## Bounded improvement
 
 [Reviewer criteria](hillclimb-review.md) for `hill-export`, `hill-evidence`, `hill-parallel`, `hill-ordinary`, `hill-benefit`, `atlas-hill-export`.
+
+[Adversarial cases](hillclimb-review.md#adversarial-cases): `hill-pivot`, `hill-mix`, `hill-meter`, `hill-resume`, `hill-exhausted`, `hill-bridge`.

@@ -282,6 +282,9 @@ def trial(case, args, output):
     except Exception as exc:
         completed, error = False, '; '.join(x for x in (error, 'Checker failed: ' + str(exc)) if x)
         result = {'facts': {'host_completed': False}, 'changed_files': None, 'probe_changes': None, 'behavior_verdict': 'UNKNOWN', 'routing_verdict': 'UNREVIEWED'}
+    if case.get('id') == 'hill-resume':
+        from hill_lab_checks import pause_facts
+        result['facts'].update(pause_facts(before, turns))
     if case.get('no_edit_before'):
         result['facts']['first_turn_workspace_matches_before'] = (turns[0]['files'] == before) if turns else None
     if condition == 'unguided':
