@@ -2,6 +2,17 @@
 
 Choose a case by the behavior at risk, then read its rubric and the linked public topic evidence before grading. Each registered ID below appears once. The grouping describes **purpose**, not execution status, success, independence, or held-out coverage. [README](README.md) owns running, evidence interpretation, claim limits, and selection of next evidence. [review.md](review.md) supplies the common four-dimension rubric; the links below locate additional governing criteria.
 
+## Satchel: choosing a direction
+
+**Rubric:** [Ambition](ambition-review.md). These cases supply the skill explicitly and do not measure automatic selection.
+
+| Cases | Boundary to inspect |
+| --- | --- |
+| `orchard-proof`, `orchard-closed` | Distinguish a usual print day from press availability. Leave time to act on feedback before the single print run. |
+| `sound-archive` | Find a new use for the recordings without assuming the easy matches represent the archive. |
+| `queues-at-dusk` | Challenge a bottleneck assumption without dropping checks or adding staff. |
+| `orchard-spelling` | Make the requested correction without unsolicited advice. |
+
 ## Reader, recovery and comparison diagnostics
 
 [Review these paired decisions](decision-review.md) with the common rubric. These are exposed synthetic cases.
