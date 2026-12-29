@@ -2,6 +2,10 @@
 
 `did-we-agree-to-this`, `distill`, `find-failures`, `session-canvas` and `to-eval` are original syntheses. `claim-check` began as an original synthesis and now includes adapted checks. The entries below distinguish each skill’s origin from later contributions. Original licenses remain in each adapted skill folder so they accompany standalone copies.
 
+## Ambition
+
+`ambition` draws on Felix Rieseberg’s four kinds of ambition. [Sources and original contributions](skills/ambition/SOURCES.md).
+
 ## Cold read
 
 `cold-read` is an original Satchel method. [Reader testing without author context — source notes](skills/cold-read/SOURCES.md).

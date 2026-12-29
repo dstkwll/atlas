@@ -17,8 +17,8 @@
     {
       "name": "satchel",
       "source": "./plugins/satchel",
-      "description": "Standalone skills for learning from sources, testing reader understanding, finding recurring failures, framing problems, refining prompts, writing, teaching, verification, evidence and agreement checks, eval design, bounded improvement, decisions, questionnaires, goals, catch-up and canvases.",
-      "version": "0.9.0"
+      "description": "Standalone skills for exploring better directions, learning from sources, testing reader understanding, finding recurring failures, framing problems, refining prompts, writing, teaching, verification, evidence and agreement checks, eval design, bounded improvement, decisions, questionnaires, goals, catch-up and canvases.",
+      "version": "0.10.0"
     }
   ]
 }
