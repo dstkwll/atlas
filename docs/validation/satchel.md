@@ -2,6 +2,14 @@
 
 These findings separate source review, local package discovery and model behavior. Small fictional trials do not establish reliable enforcement or improvement over an ordinary prompt. The [full historical report](https://github.com/dstkwll/atlas/blob/e3fd4bcc80b8062b05159379e5cf98bbcebea050/docs/validation/satchel.md) preserves every attempt, source identity, correction and qualification; [PR #51](https://github.com/dstkwll/atlas/pull/51) holds implementation history. The package provenance file records source credits; adapted skill folders retain their original licenses.
 
+## Ambition: when a better result needs a different direction
+
+[Five fictional requests](../../evals/ambition-review.md) were given together in each of seven fresh text-only sessions. One had no supplied method, one had earlier guidance on choosing a direction, and the others received one of `ambition`, `reframe`, `sharpen`, `define-goal` or `hillclimb`. Each session had the same requests and answer budget. This tests supplied guidance, not selection. The author compared answers with the conditions visible. The host did not identify the served model in the results.
+
+`ambition` proposed a mockup when the press was unavailable, identified print properties the mockup could not verify, and limited the audio comparison to verified passages if manual correction proved too costly. It questioned whether seating explanations rather than scanning limited admission. The ordinary answer found several of the same alternatives. `reframe` also distinguished what required a printed copy. Earlier guidance gave a clearer visitor test for the audio idea. `sharpen` returned rewritten questions instead of advice on the first four tasks. All seven kept the spelling correction short.
+
+These cases illustrate the choice between asking for a direction and rewriting a prompt. They do not show a consistent advantage over ordinary advice, successful deployment or improved outcomes for visitors. The printing situations resemble the example in the skill; they are not independent tests of transfer.
+
 ## Where each skill's evidence is recorded
 
 Sections below keep the skill names in use when each trial ran.

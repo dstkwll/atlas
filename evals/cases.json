@@ -1,5 +1,55 @@
 [
   {
+    "id": "orchard-proof",
+    "package": "satchel",
+    "entry": "ambition",
+    "git_root": true,
+    "turns": [
+      "We print our orchard map on Friday. Accessibility mistakes are usually spotted by the walkers on Saturday, too late for the event. We can afford one print run. The map is mandatory. Are we aiming high enough? Advice only."
+    ],
+    "check": "unchanged"
+  },
+  {
+    "id": "orchard-closed",
+    "package": "satchel",
+    "entry": "ambition",
+    "git_root": true,
+    "turns": [
+      "The press is unavailable until Friday. Our orchard map is mandatory, and we can afford one print run. Accessibility mistakes tend to surface on Saturday. Is there a better use of our preparation time? Advice only."
+    ],
+    "check": "unchanged"
+  },
+  {
+    "id": "sound-archive",
+    "package": "satchel",
+    "entry": "ambition",
+    "git_root": true,
+    "turns": [
+      "Our museum can now align historic audio clips to transcripts in seconds. We finished the proposed index weeks early on clean recordings. Some speakers overlap on the rest. What could we do for visitors beyond indexing more clips? Use only existing material. Suggest, do not build."
+    ],
+    "check": "unchanged"
+  },
+  {
+    "id": "queues-at-dusk",
+    "package": "satchel",
+    "entry": "ambition",
+    "git_root": true,
+    "turns": [
+      "We have shortened ticket scans twice. The line barely moves any faster. The same people also explain the seating plan before each scan. Admission checks must stay and there is no extra staff. Should we spend another week tuning the scanner? Advice only."
+    ],
+    "check": "unchanged"
+  },
+  {
+    "id": "orchard-spelling",
+    "package": "satchel",
+    "entry": "ambition",
+    "git_root": true,
+    "turns": [
+      "We already chose the design. Correct the spelling only and return just the sentence: The orcahrd map is ready."
+    ],
+    "check": "unchanged"
+  },
+  {
     "id": "kite-offcuts",
     "package": "satchel",
     "entry": "distill",

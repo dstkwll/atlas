@@ -4,6 +4,7 @@ A collection of standalone skills for everyday work with an agent. Each skill wo
 
 | Skill | Use it to |
 | --- | --- |
+| [ambition](skills/ambition/SKILL.md) | Challenge a plan, find a new use for a capability or break out of diminishing returns. |
 | [hillclimb](skills/hillclimb/SKILL.md) | Improve a result through bounded trials, keeping only demonstrated gains. |
 | [reframe](skills/reframe/SKILL.md) | Distinguish problems that sound alike and name the observations that separate them. |
 | [sharpen](skills/sharpen/SKILL.md) | Make a prompt more rigorous without widening its scope or carrying it out. |
@@ -23,6 +24,8 @@ A collection of standalone skills for everyday work with an agent. Each skill wo
 | [catch-me-up](skills/catch-me-up/SKILL.md) | Catch up on current work and decisions that need you. |
 | [define-goal](skills/define-goal/SKILL.md) | Turn an intention into a bounded, verifiable objective. |
 | [session-canvas](skills/session-canvas/SKILL.md) | Discover and maintain a visual map of the current session. |
+
+Use `ambition` for “We hit our target a month early. What could we do now that was out of reach before?” It can recommend staying the course. Use `reframe` to distinguish possible problems or `sharpen` to strengthen a prompt without widening it.
 
 Use `hillclimb` when you want to try changes, compare them and keep the best supported result. For example: “Try up to three revisions to shorten this checklist while preserving every required step. Stop if it fits on one page.” A request to assess existing results alone does not start experiments.
 
@@ -82,7 +85,7 @@ Choose plugin installation or manual copying for a skill in each host. Keeping b
 
 ## Sources and evidence
 
-The package records source credits and modification details in [PROVENANCE.md](PROVENANCE.md), separate from the task instructions. The adapted skills draw from Matt Pocock, Lauren Tan and OpenAI, with additional writing ideas from Sushruth. `cold-read`, `did-we-agree-to-this`, `distill`, `find-failures`, `session-canvas` and `to-eval` are original syntheses. `claim-check` began as an original synthesis and now includes adapted checks. `catch-me-up` began as the project owner’s original synthesis, with Ketchup guidance incorporated in the Satchel revision. Each skill with an upstream contribution retains its applicable license. Keep that license when copying a standalone skill.
+The package records source credits and modification details in [PROVENANCE.md](PROVENANCE.md), separate from the task instructions. The adapted skills draw from Matt Pocock, Lauren Tan and OpenAI, with additional writing ideas from Sushruth. `ambition`, `cold-read`, `did-we-agree-to-this`, `distill`, `find-failures`, `session-canvas` and `to-eval` are original syntheses. `claim-check` began as an original synthesis and now includes adapted checks. `catch-me-up` began as the project owner’s original synthesis, with Ketchup guidance incorporated in the Satchel revision. Each skill with an upstream contribution retains its applicable license. Keep that license when copying a standalone skill.
 
 All Satchel skills allow normal model discovery. Each has a distinct task and contains its own required instructions; Satchel adds no lead, required sequence, service, hooks, scripts or MCP servers. Session Canvas may create a session-scoped extension through Copilot's existing builder when that is the chosen surface. The authoring skill retains Matt's conceptual vocabulary and two-file structure. The teaching skill serves conversational learning rather than maintaining a course workspace. Atlas retains its separate software-lead and authoring methods.
 
